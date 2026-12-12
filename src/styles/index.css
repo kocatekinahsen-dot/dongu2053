@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/*
+ * DÖNGÜ2053 — Sanat yönetimi: "Karabük Konveyörü"
+ * ------------------------------------------------------------------
+ * Kireç sıvalı kâğıt, dökme demir siyahı ve tek bir vurgu: zincifre
+ * (hem erimiş çelik hem Safranbolu safranı). Cumhuriyetin ilk sanayi
+ * afişlerinden ve çelikhane malzemelerinden beslenen, yeşil/neon
+ * "eko" estetiğinin bilinçli olarak dışında duran bir kimlik.
+ */
+@theme {
+  /* Kâğıt yüzeyler */
+  --color-paper: #ECE7DE;
+  --color-paper-2: #E2DCCF;
+  --color-paper-3: #F4F1EA;
+  --color-ink: #16130F;
+  --color-ink-2: #4A453D;
+  --color-stone: #6E685E;
+  --color-rule: #CBC3B4;
+
+  /* Dökme demir yüzeyler */
+  --color-iron: #14120F;
+  --color-iron-2: #1C1915;
+  --color-iron-3: #26221D;
+  --color-iron-rule: #322D26;
+  --color-fog: #ECE6DA;
+  --color-ash: #9A9183;
+
+  /* Tek vurgu ve iki yardımcı */
+  --color-vermilion: #D63B16;
+  --color-molten: #FF5A2A;
+  --color-saffron: #E9A92E;
+  --color-steel: #8FA6B8;
+
+  /* Çalışma alanı bileşenlerinin kullandığı eski adlar — demir paletine eşlendi */
+  --color-obsidian: #14120F;
+  --color-forest: #1A1714;
+  --color-emerald-deep: #221E19;
+  --color-panel: #1A1714;
+  --color-line: #2F2A24;
+  --color-lime: #FF5A2A;
+  --color-emerald: #E9A92E;
+  --color-mint: #E9A92E;
+  --color-cyan: #8FA6B8;
+  --color-soft: #ECE6DA;
+  --color-muted: #9A9183;
+  --color-amber: #E9A92E;
+  --color-rust: #E0673A;
+
+  --font-display: "Big Shoulders", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --ease-loop: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  ::selection { background: var(--color-vermilion); color: var(--color-paper); }
+  :focus-visible { outline: 2px solid var(--color-vermilion); outline-offset: 3px; }
+  * { scrollbar-width: thin; scrollbar-color: #9a9183 transparent; }
+}
+
+/* Kâğıt kapsamı: paylaşılan bileşenler açık zeminde kullanıldığında eski adları açık değerlere çevirir */
+.paper-scope {
+  color: #16130F;
+  color-scheme: light;
+  --color-ink: #16130F;
+  --color-ink-2: #4A453D;
+  --color-stone: #6E685E;
+  --color-rule: #CBC3B4;
+  --color-vermilion: #D63B16;
+  --color-obsidian: #ECE7DE;
+  --color-forest: #E2DCCF;
+  --color-emerald-deep: #E2DCCF;
+  --color-panel: #F4F1EA;
+  --color-line: #CBC3B4;
+  --color-lime: #D63B16;
+  --color-mint: #2E7A4E;
+  --color-emerald: #2E7A4E;
+  --color-cyan: #3D5A73;
+  --color-soft: #16130F;
+  --color-muted: #5E584F;
+  --color-amber: #8F5C0C;
+  --color-rust: #B4421C;
+  color: var(--color-ink);
+}
+
+/* Demir kapsamı: çalışma alanı ve koyu "plaka" bölümler */
+.iron-scope {
+  background: var(--color-iron);
+  color: var(--color-fog);
+  color-scheme: dark;
+  --color-rule: #322D26;
+  --color-ink: #ECE6DA;
+  --color-ink-2: #B8AFA1;
+  --color-stone: #9A9183;
+  --color-vermilion: #FF5A2A;
+}
+
+@layer components {
+  .label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-stone); }
+  .poster { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; line-height: 0.86; }
+  .serif-i { font-family: var(--font-serif); font-style: italic; font-weight: 400; text-transform: none; letter-spacing: -0.01em; }
+
+  .btn-solid {
+    display: inline-flex; align-items: center; gap: .75rem; padding: 1rem 1.4rem 1rem 1.25rem;
+    background: var(--color-vermilion); color: #F4F1EA; font-weight: 600; font-size: 15px; border-radius: 2px;
+    transition: background .25s, transform .4s var(--ease-out-expo);
+  }
+  .btn-solid:hover { background: #B8300F; }
+  .iron-scope .btn-solid:hover { background: #FF7445; }
+  .btn-line {
+    display: inline-flex; align-items: center; gap: .6rem; padding: 1rem 0; font-weight: 500; font-size: 15px;
+    background-image: linear-gradient(currentColor, currentColor); background-size: 100% 1px; background-repeat: no-repeat; background-position: 0 calc(100% - .7rem);
+    transition: background-size .4s var(--ease-out-expo);
+  }
+  .btn-line:hover { background-size: 0% 1px; background-position: 100% calc(100% - .7rem); }
+
+  /* --- Çalışma alanı (eski bileşen adları, yeni üslup) --- */
+  .eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-muted); }
+  .display { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em; line-height: 0.95; }
+  .panel { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: 3px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: .4rem; border-radius: 2px; padding: .2rem .55rem; font-size: 11px;
+    font-family: var(--font-mono); letter-spacing: .04em; border: 1px solid var(--color-line);
+  }
+  .text-gradient { color: var(--color-lime); }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: .6rem; border-radius: 2px; padding: .85rem 1.25rem;
+    background: var(--color-lime); color: #14120F; font-weight: 600; transition: filter .25s;
+  }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: .6rem; border-radius: 2px; padding: .85rem 1.25rem;
+    border: 1px solid var(--color-line); color: var(--color-soft); font-weight: 500; transition: border-color .25s;
+  }
+  .btn-ghost:hover { border-color: var(--color-soft); }
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--color-line) 60%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 60%, transparent) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .scanline {
+    position: absolute; left: 0; right: 0; height: 2px; background: var(--color-lime);
+    animation: scan 2.4s var(--ease-loop) infinite;
+  }
+  /* Kâğıt dokusu — çok hafif */
+  .grain::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .07; mix-blend-mode: multiply; z-index: 60;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0 0.2 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@keyframes scan { 0% { top: 0% } 50% { top: 100% } 100% { top: 0% } }
+@keyframes spin-slow { to { transform: rotate(360deg) } }
+@keyframes pulse-ring { 0% { transform: scale(.85); opacity: .9 } 100% { transform: scale(2); opacity: 0 } }
+@keyframes dash { to { stroke-dashoffset: -200 } }
+@keyframes float-y { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+@keyframes blink { 0%, 100% { opacity: 1 } 50% { opacity: .25 } }
+
+.animate-spin-slow { animation: spin-slow 30s linear infinite; }
+.animate-pulse-ring { animation: pulse-ring 2.4s var(--ease-out-expo) infinite; }
+.animate-dash { animation: dash 8s linear infinite; }
+.animate-float { animation: float-y 5s ease-in-out infinite; }
+.animate-blink { animation: blink 1.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  .scanline { display: none; }
+}
