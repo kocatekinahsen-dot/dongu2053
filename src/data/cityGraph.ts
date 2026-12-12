@@ -158,13 +158,55 @@ export const FLOWS: ResourceFlow[] = seeds.map(([id, from, to, materialId, month
   id, from, to, materialId, monthlyQuantity, verification, requirements, provenance: SIM,
 }))
 
+/* ------------------------------------------------------------------
+ * Etkin şehir verisi (kayıt defteri)
+ * Varsayılan: yukarıdaki yerel DEMO verisi. Backend bağlıysa
+ * `registerCityData` ile API'den gelen pilot ağ yüklenir; arama
+ * fonksiyonları ve döngü motoru her zaman etkin veriyi kullanır.
+ * ------------------------------------------------------------------ */
+export interface CityData {
+  organizations: Organization[]
+  flows: ResourceFlow[]
+  materials: Material[]
+}
+
+const DEMO_DATA: CityData = { organizations: ORGANIZATIONS, flows: FLOWS, materials: MATERIALS }
+let current: CityData = DEMO_DATA
+let mIndex = new Map<string, Material>()
+let oIndex = new Map<string, Organization>()
+
+function reindex() {
+  mIndex = new Map(current.materials.map((m) => [m.id, m]))
+  oIndex = new Map(current.organizations.map((o) => [o.id, o]))
+}
+reindex()
+
+export const demoCityData = (): CityData => DEMO_DATA
+export const getCityData = (): CityData => current
+export function registerCityData(d: CityData) {
+  current = d
+  reindex()
+}
+
+/** Demo kimliklerinin backend bilgi tabanındaki karşılıkları (yalnızca etkin veride yoksa kullanılır). */
+const ALIASES: Record<string, string> = {
+  slagsample: 'gbf_slag',
+  slag: 'gbf_slag',
+  aggregate: 'slag_aggregate',
+  scraps: 'cotton_scraps',
+  canteen: 'foodwaste',
+  household: 'foodwaste',
+}
+export const resolveMaterialId = (id: string) => (mIndex.has(id) ? id : ALIASES[id] && mIndex.has(ALIASES[id]) ? ALIASES[id] : id)
+export const hasMaterial = (id: string) => mIndex.has(resolveMaterialId(id))
+
 export const materialById = (id: string) => {
-  const m = MATERIALS.find((x) => x.id === id)
+  const m = mIndex.get(resolveMaterialId(id))
   if (!m) throw new Error(`Bilinmeyen malzeme: ${id}`)
   return m
 }
 export const orgById = (id: string) => {
-  const o = ORGANIZATIONS.find((x) => x.id === id)
+  const o = oIndex.get(id)
   if (!o) throw new Error(`Bilinmeyen kuruluş: ${id}`)
   return o
 }

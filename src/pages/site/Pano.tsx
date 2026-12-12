@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { computeCityKpis } from '../../engine/kpis'
 import { discoverLoops } from '../../engine/loops'
 import { CATEGORY_META, VERIFICATION_META } from '../../domain/categories'
-import { FLOWS } from '../../data/cityGraph'
+import { useCity } from '../../store/useCityData'
 import { fmtInt, fmtTRY } from '../../engine/impact'
 import { useAppStore } from '../../store/useAppStore'
 import { hasWorkspace } from '../../components/site/SiteLayout'
@@ -11,8 +11,10 @@ import { hasWorkspace } from '../../components/site/SiteLayout'
 /** Şehir Panosu — vatandaş için sade: üç sayı, tek grafik, kanıt durumu. Ayrıntılı analitik çalışma alanında. */
 export default function Pano() {
   const role = useAppStore((s) => s.role)
-  const loops = useMemo(() => discoverLoops({ maxLength: 6 }).loops.length, [])
-  const k = useMemo(() => computeCityKpis(loops), [loops])
+  const city = useCity()
+  const FLOWS = city.flows
+  const loops = useMemo(() => discoverLoops({ maxLength: 6, flows: city.flows, nodeIds: city.organizations.map((o) => o.id) }).loops.length, [city])
+  const k = useMemo(() => computeCityKpis(loops, city), [loops, city])
   const max = Math.max(...k.byCategory.map((c) => c.tons))
   const total = k.byCategory.reduce((s, c) => s + c.tons, 0)
   const [hover, setHover] = useState<string | null>(null)

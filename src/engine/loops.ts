@@ -1,6 +1,6 @@
 import type { CircularLoop, ResourceCategory, ResourceFlow } from '../domain/types'
 import { VERIFICATION_META } from '../domain/categories'
-import { FLOWS, ORGANIZATIONS, materialById } from '../data/cityGraph'
+import { getCityData, materialById } from '../data/cityGraph'
 import { findElementaryCycles, rotateCycle, type CycleSearchStats } from './cycles'
 import { IMPACT_ASSUMPTION, flowCo2, flowTons, flowValue } from './impact'
 
@@ -58,8 +58,9 @@ export function buildLoop(cycle: string[], flows: ResourceFlow[]): RankedLoop {
  * Skor = 0.45·güven + 0.30·norm(değer) + 0.25·norm(CO2) — ağırlıklar ayarlanabilir.
  */
 export function discoverLoops(opts: { maxLength?: number; flows?: ResourceFlow[]; nodeIds?: string[] } = {}): LoopDiscoveryOutput {
-  const flows = opts.flows ?? FLOWS
-  const nodeIds = opts.nodeIds ?? ORGANIZATIONS.map((o) => o.id)
+  const city = getCityData()
+  const flows = opts.flows ?? city.flows
+  const nodeIds = opts.nodeIds ?? city.organizations.map((o) => o.id)
   const trace: string[] = []
   const { cycles, stats } = findElementaryCycles(nodeIds, flows, { maxLength: opts.maxLength ?? 6, trace })
   const loops = cycles.map((c) => buildLoop(rotateCycle(c, c.includes('cafes') ? 'cafes' : c[0]), flows))

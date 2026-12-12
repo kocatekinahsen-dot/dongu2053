@@ -5,6 +5,7 @@ import { ALL_MODULES } from '../../modules/registry'
 import { NOTIFICATIONS } from '../../data/demo'
 import { useAppStore } from '../../store/useAppStore'
 import { ROLES } from '../../domain/roles'
+import { useCityData } from '../../store/useCityData'
 
 function useClickAway(cb: () => void) {
   const ref = useRef<HTMLDivElement>(null)
@@ -85,7 +86,7 @@ export function Topbar({ onMenu }: { onMenu: () => void }) {
 
       <div className="ml-auto flex items-center gap-2">
         <span className="hidden md:inline-flex chip text-amber border-amber/30 bg-amber/5" title="Tüm veriler simülasyon / demo amaçlıdır">
-          <FlaskConical size={12} /> DEMO VERİ · SİMÜLASYON
+          <FlaskConical size={12} /> <ModeLabel />
         </span>
         <div className="relative">
           <button onClick={() => setOpen(open === 'notif' ? null : 'notif')} className="relative w-9 h-9 grid place-items-center rounded-full border border-line hover:border-white/20" aria-label="Bildirimler">
@@ -123,4 +124,10 @@ export function Topbar({ onMenu }: { onMenu: () => void }) {
       </div>
     </header>
   )
+}
+
+/** Veri modu etiketi: canlı API'de bile kuruluş verisi simülasyondur. */
+function ModeLabel() {
+  const status = useCityData((s) => s.status)
+  return <>{status === 'live' ? 'CANLI API' : 'DEMO VERİ'} · SİMÜLASYON</>
 }

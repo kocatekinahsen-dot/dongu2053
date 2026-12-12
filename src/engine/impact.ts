@@ -29,6 +29,8 @@ const TON_PER_UNIT: Record<Material['unit'], number> = {
   litre: 0.00092,
   adet: 0.004,
   MWh: 0,
+  // Hacim → kütle için malzemeye özgü yoğunluk gerekir; tahmin edilmez, tonaja katılmaz.
+  m3: 0,
 }
 /** MWh başına kaçınılan tCO2e (fosil ısı yerine atık ısı — varsayım) */
 const CO2_PER_MWH = 0.2

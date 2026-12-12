@@ -1,30 +1,29 @@
 import { useEffect, useState } from 'react'
 import type { Organization, ResourceFlow } from '../domain/types'
 import type { LoopDiscoveryOutput } from '../engine/loops'
+import { ensureCityData, useCityData } from '../store/useCityData'
 import { api } from './api'
 
-/** Şehir grafını servis katmanından yükler (mock → anında, http → ağ). */
+/** Şehir grafını depodan okur (mock → anında, http → ağ; hata → açıkça bildirilen demo). */
 export function useCityGraph() {
-  const [data, setData] = useState<{ orgs: Organization[]; flows: ResourceFlow[] } | null>(null)
-  const [error, setError] = useState<string | null>(null)
+  const { data: city, status, error } = useCityData()
   useEffect(() => {
-    let live = true
-    Promise.all([api.getOrganizations(), api.getFlows()])
-      .then(([orgs, flows]) => live && setData({ orgs, flows }))
-      .catch((e: Error) => live && setError(e.message))
-    return () => {
-      live = false
-    }
+    void ensureCityData()
   }, [])
-  return { data, error }
+  const data: { orgs: Organization[]; flows: ResourceFlow[] } | null =
+    status === 'loading' ? null : { orgs: city.organizations, flows: city.flows }
+  return { data, error, status }
 }
 
 export function useLoopDiscovery(maxLength = 6, auto = true) {
   const [out, setOut] = useState<LoopDiscoveryOutput | null>(null)
   const [running, setRunning] = useState(false)
+  const city = useCityData((s) => s.data)
+  const status = useCityData((s) => s.status)
   const run = async (len = maxLength) => {
     setRunning(true)
     try {
+      await ensureCityData()
       const r = await api.discoverLoops({ maxLength: len })
       setOut(r)
       return r
@@ -33,8 +32,8 @@ export function useLoopDiscovery(maxLength = 6, auto = true) {
     }
   }
   useEffect(() => {
-    if (auto) void run()
+    if (auto && status !== 'loading') void run()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [city, status])
   return { out, running, run }
 }

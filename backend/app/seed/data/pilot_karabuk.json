@@ -1,0 +1,243 @@
+{
+  "_meta": {
+    "name": "Karabük pilot ekosistemi",
+    "version": "0.2.0",
+    "provenance": "SIMULATED",
+    "statement": "Bu veri seti TEMSİLİDİR. Kuruluşlar sektör arketipleridir; hiçbiri gerçek bir şirketi temsil etmez. Tüm miktarlar senaryo üretimidir. Konum alanları bilinçli olarak boş bırakılmıştır (gerçek koordinat kullanılmadı). layout değerleri yalnızca ağ görselleştirmesi içindir.",
+    "updated": "2026-12-12"
+  },
+  "scenario_unit_values": {
+    "_provenance": "ASSUMED",
+    "_note": "Temsili senaryo birim değerleri (TL / ana birim). Piyasa verisi değildir; döngü sıralamasında yalnızca göreli ağırlık için kullanılır.",
+    "coffee": 1800, "substrate": 900, "compost": 2500, "produce": 22000, "foodwaste": 400, "vegetable_fruit_residue": 300,
+    "greenwaste": 300, "stale_bread": 1500, "oil": 18, "biodiesel": 38, "mushroom": 90000,
+    "steelsheet": 31000, "swarf": 9000, "scrap": 11000, "cscrap": 7000, "aluminium_scrap": 0, "copper_scrap": 0,
+    "gbf_slag": 450, "steel_slag": 300, "mill_scale": 0, "slag_cement": 3200, "recycled_aggregate": 650, "cd_concrete": 50,
+    "sawdust": 1200, "wood_offcuts": 1500, "treated_wood_waste": 0, "wood_pellets": 6000, "particleboard": 9000,
+    "cotton_scraps": 3500, "polyester_scraps": 0, "clothes": 6000, "linen": 4000, "upcycled": 160, "reused_clothing": 0,
+    "pet_bottles": 0, "rpet_flakes": 0, "glass_cullet": 0, "cardboard": 0, "recycled_board": 0,
+    "pc": 4500, "used_phone": 0, "ewaste": 14000, "components": 90, "repaired": 2500, "furniture": 0, "reused_furniture": 0
+  },
+  "organizations": [
+    { "id": "citizens", "name": "Haneler (Merkez mahalleleri)", "short_name": "Haneler", "org_type": "household", "district": "Merkez", "represents_count": 1200,
+      "description": "Gönüllü hanelerin temsili kümesi.", "layout": [0.03, 0.52], "licenses": [],
+      "supplies": [
+        { "material": "oil", "quantity": 3100, "unit": "litre" },
+        { "material": "clothes", "quantity": 8, "unit": "ton" },
+        { "material": "pc", "quantity": 40, "unit": "adet" },
+        { "material": "used_phone", "quantity": 60, "unit": "adet" },
+        { "material": "pet_bottles", "quantity": 6, "unit": "ton" },
+        { "material": "furniture", "quantity": 25, "unit": "adet" }
+      ],
+      "demands": [
+        { "material": "repaired", "quantity": 70, "unit": "adet" },
+        { "material": "reused_furniture", "quantity": 20, "unit": "adet" }
+      ] },
+    { "id": "cafes", "name": "Kafe kümesi (Merkez ve kampüs çevresi)", "short_name": "Kafeler", "org_type": "cafe", "district": "Merkez", "represents_count": 45,
+      "description": "Kafe işletmelerinin temsili kümesi.", "layout": [0.22, 0.05], "licenses": [],
+      "supplies": [
+        { "material": "coffee", "quantity": 9, "unit": "ton", "quality": { "collection_interval_hours": 24, "foreign_matter": "low" } },
+        { "material": "oil", "quantity": 5200, "unit": "litre" },
+        { "material": "cardboard", "quantity": 4, "unit": "ton" },
+        { "material": "glass_cullet", "quantity": 2, "unit": "ton" }
+      ],
+      "demands": [ { "material": "produce", "quantity": 6, "unit": "ton" } ] },
+    { "id": "restaurants", "name": "Restoran kümesi", "short_name": "Restoranlar", "org_type": "restaurant", "district": "Merkez", "represents_count": 60,
+      "description": "Restoran ve lokantaların temsili kümesi.", "layout": [0.41, 0.05], "licenses": [],
+      "supplies": [
+        { "material": "foodwaste", "quantity": 30, "unit": "ton" },
+        { "material": "vegetable_fruit_residue", "quantity": 12, "unit": "ton" },
+        { "material": "oil", "quantity": 4000, "unit": "litre" },
+        { "material": "glass_cullet", "quantity": 3, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "produce", "quantity": 10, "unit": "ton" },
+        { "material": "mushroom", "quantity": 1, "unit": "kg" }
+      ] },
+    { "id": "hotels", "name": "Safranbolu konaklama tesisleri", "short_name": "Oteller", "org_type": "hotel", "district": "Safranbolu", "represents_count": 12,
+      "description": "Konaklama tesislerinin temsili kümesi.", "layout": [0.60, 0.05], "licenses": [],
+      "supplies": [
+        { "material": "linen", "quantity": 3, "unit": "ton" },
+        { "material": "foodwaste", "quantity": 22, "unit": "ton" },
+        { "material": "vegetable_fruit_residue", "quantity": 8, "unit": "ton" },
+        { "material": "glass_cullet", "quantity": 2, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "upcycled", "quantity": 900, "unit": "adet" },
+        { "material": "produce", "quantity": 4, "unit": "ton" },
+        { "material": "wood_pellets", "quantity": 15, "unit": "ton" }
+      ] },
+    { "id": "bakery", "name": "Fırın kümesi", "short_name": "Fırınlar", "org_type": "bakery", "district": "Merkez", "represents_count": 30,
+      "description": "Ekmek fırınlarının temsili kümesi.", "layout": [0.41, 0.29], "licenses": [],
+      "supplies": [ { "material": "stale_bread", "quantity": 5, "unit": "ton", "quality": { "mould_free": true } } ],
+      "demands": [] },
+    { "id": "carpentry", "name": "Marangoz atölyeleri", "short_name": "Marangozlar", "org_type": "carpentry", "district": "Safranbolu", "represents_count": 20,
+      "description": "Mobilya ve doğrama atölyelerinin temsili kümesi.", "layout": [0.79, 0.52], "licenses": [],
+      "supplies": [
+        { "material": "sawdust", "quantity": 12, "unit": "ton", "contaminants": [] },
+        { "material": "wood_offcuts", "quantity": 8, "unit": "ton", "contaminants": [] },
+        { "material": "treated_wood_waste", "quantity": 3, "unit": "ton", "contaminants": ["paint", "chemical_treatment"] }
+      ],
+      "demands": [ { "material": "particleboard", "quantity": 40, "unit": "m3" } ] },
+    { "id": "textile", "name": "Konfeksiyon atölyeleri", "short_name": "Tekstil", "org_type": "textile_workshop", "district": "Merkez", "represents_count": 15,
+      "description": "Konfeksiyon ve onarım atölyelerinin temsili kümesi.", "layout": [0.79, 0.05], "licenses": [],
+      "supplies": [
+        { "material": "cotton_scraps", "quantity": 5, "unit": "ton" },
+        { "material": "polyester_scraps", "quantity": 2, "unit": "ton" },
+        { "material": "cardboard", "quantity": 1.5, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "linen", "quantity": 3, "unit": "ton", "intended_transformation": "T33" },
+        { "material": "recycled_board", "quantity": 1.5, "unit": "ton" }
+      ] },
+    { "id": "steel", "name": "Entegre demir-çelik tesisi (temsili arketip)", "short_name": "Demir-Çelik", "org_type": "steel_plant", "district": null, "represents_count": null,
+      "description": "Ağır sanayi arketipi. Gerçek bir tesisin üretim veya atık verisi DEĞİLDİR.", "layout": [0.79, 0.96], "licenses": [],
+      "supplies": [
+        { "material": "gbf_slag", "quantity": 900, "unit": "ton" },
+        { "material": "steel_slag", "quantity": 400, "unit": "ton" },
+        { "material": "mill_scale", "quantity": 60, "unit": "ton", "contaminants": ["oil"] },
+        { "material": "steelsheet", "quantity": 300, "unit": "ton" }
+      ],
+      "demands": [ { "material": "scrap", "quantity": 140, "unit": "ton", "intended_transformation": "T12", "processing_capacity": 500 } ] },
+    { "id": "metalworks", "name": "Metal işleme atölyeleri (OSB)", "short_name": "Metal Atölye", "org_type": "metalworks", "district": "Merkez", "represents_count": 30,
+      "description": "Talaşlı imalat yapan küçük ve orta ölçekli atölyelerin temsili kümesi.", "layout": [0.60, 0.75], "licenses": [],
+      "supplies": [
+        { "material": "swarf", "quantity": 45, "unit": "ton", "contaminants": ["oil"] },
+        { "material": "aluminium_scrap", "quantity": 4, "unit": "ton" },
+        { "material": "copper_scrap", "quantity": 300, "unit": "kg" }
+      ],
+      "demands": [ { "material": "steelsheet", "quantity": 300, "unit": "ton" } ] },
+    { "id": "cement", "name": "Çimento üreticisi (temsili arketip)", "short_name": "Çimento", "org_type": "cement_plant", "district": null, "represents_count": null,
+      "description": "Cüruflu çimento üretebilen tesis arketipi. Gerçek tesis verisi değildir.", "layout": [0.60, 0.96], "licenses": [],
+      "supplies": [ { "material": "slag_cement", "quantity": 1200, "unit": "ton" } ],
+      "demands": [ { "material": "gbf_slag", "quantity": 800, "unit": "ton", "intended_transformation": "T17", "processing_capacity": 800 } ] },
+    { "id": "mushroom", "name": "Mantar üreticisi", "short_name": "Mantar", "org_type": "mushroom_producer", "district": "Safranbolu", "represents_count": null,
+      "description": "İstiridye mantarı üreticisi arketipi.", "layout": [0.22, 0.29], "licenses": [],
+      "supplies": [
+        { "material": "substrate", "quantity": 14, "unit": "ton" },
+        { "material": "mushroom", "quantity": 2000, "unit": "kg" }
+      ],
+      "demands": [ { "material": "coffee", "quantity": 9, "unit": "ton", "intended_transformation": "T01",
+        "quality_requirements": { "collection_interval_hours": { "max": 24 } } } ] },
+    { "id": "compost", "name": "Kompost tesisi", "short_name": "Kompost", "org_type": "composting_facility", "district": "Merkez", "represents_count": null,
+      "description": "Organik atıkları kontrollü kompostlayan tesis arketipi.", "layout": [0.22, 0.52], "licenses": [],
+      "supplies": [ { "material": "compost", "quantity": 58, "unit": "ton" } ],
+      "demands": [
+        { "material": "substrate", "quantity": 14, "unit": "ton", "intended_transformation": "T03" },
+        { "material": "vegetable_fruit_residue", "quantity": 20, "unit": "ton", "intended_transformation": "T04" },
+        { "material": "foodwaste", "quantity": 30, "unit": "ton", "intended_transformation": "T10" },
+        { "material": "greenwaste", "quantity": 35, "unit": "ton", "intended_transformation": "T05" }
+      ] },
+    { "id": "farmers", "name": "Çiftçi kooperatifi (Eflani–Ovacık–Yenice)", "short_name": "Çiftçiler", "org_type": "farm", "district": "Eflani", "represents_count": 80,
+      "description": "Sebze ve hayvancılık yapan üreticilerin temsili kümesi.", "layout": [0.41, 0.52], "licenses": [],
+      "supplies": [ { "material": "produce", "quantity": 25, "unit": "ton" } ],
+      "demands": [
+        { "material": "compost", "quantity": 40, "unit": "ton" },
+        { "material": "stale_bread", "quantity": 5, "unit": "ton", "intended_transformation": "T08", "quality_requirements": { "mould_free": { "eq": true } } },
+        { "material": "foodwaste", "quantity": 10, "unit": "ton", "intended_transformation": "T09" }
+      ] },
+    { "id": "schools", "name": "Okullar", "short_name": "Okullar", "org_type": "school", "district": "Merkez", "represents_count": 60,
+      "description": "İlk ve ortaöğretim kurumlarının temsili kümesi.", "layout": [0.03, 0.75], "licenses": [],
+      "supplies": [
+        { "material": "ewaste", "quantity": 1.2, "unit": "ton" },
+        { "material": "foodwaste", "quantity": 6, "unit": "ton" },
+        { "material": "pet_bottles", "quantity": 2, "unit": "ton" },
+        { "material": "cardboard", "quantity": 2, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "pc", "quantity": 40, "unit": "adet", "intended_transformation": "T40" },
+        { "material": "produce", "quantity": 3, "unit": "ton" },
+        { "material": "wood_pellets", "quantity": 30, "unit": "ton" }
+      ] },
+    { "id": "repair", "name": "Elektronik tamir atölyeleri", "short_name": "Tamir", "org_type": "electronics_repair", "district": "Merkez", "represents_count": 8,
+      "description": "Bilgisayar ve telefon onarım atölyelerinin temsili kümesi.", "layout": [0.60, 0.52], "licenses": [],
+      "supplies": [ { "material": "repaired", "quantity": 70, "unit": "adet" } ],
+      "demands": [
+        { "material": "components", "quantity": 300, "unit": "kg", "intended_transformation": "T45" },
+        { "material": "used_phone", "quantity": 60, "unit": "adet", "intended_transformation": "T41" }
+      ] },
+    { "id": "recycling", "name": "Yetkili atık toplama ve ayrıştırma tesisi", "short_name": "Geri Kazanım", "org_type": "licensed_collector", "district": "Merkez", "represents_count": null,
+      "description": "Lisanslı toplama-ayrıştırma ve AEEE işleme tesisi arketipi.", "layout": [0.41, 0.75], "licenses": ["weee_treatment", "scrap_processing"],
+      "supplies": [
+        { "material": "scrap", "quantity": 140, "unit": "ton" },
+        { "material": "components", "quantity": 300, "unit": "kg" },
+        { "material": "rpet_flakes", "quantity": 6, "unit": "ton" },
+        { "material": "glass_cullet", "quantity": 7, "unit": "ton", "contaminants": [] },
+        { "material": "cardboard", "quantity": 7, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "swarf", "quantity": 45, "unit": "ton", "intended_transformation": "T15", "accepts_with_pretreatment": ["oil"] },
+        { "material": "cscrap", "quantity": 60, "unit": "ton", "intended_transformation": "T16" },
+        { "material": "ewaste", "quantity": 1.2, "unit": "ton", "intended_transformation": "T42" },
+        { "material": "pet_bottles", "quantity": 8, "unit": "ton", "intended_transformation": "T35" },
+        { "material": "glass_cullet", "quantity": 7, "unit": "ton", "role": "collection" },
+        { "material": "cardboard", "quantity": 7, "unit": "ton", "role": "collection" },
+        { "material": "aluminium_scrap", "quantity": 4, "unit": "ton", "role": "collection" },
+        { "material": "copper_scrap", "quantity": 300, "unit": "kg", "role": "collection" }
+      ] },
+    { "id": "social", "name": "Sosyal yardım kuruluşu (eşya bankası)", "short_name": "Eşya Bankası", "org_type": "social_aid", "district": "Merkez", "represents_count": null,
+      "description": "Giysi ve eşya bağışlarını ihtiyaç sahiplerine ulaştıran kuruluş arketipi.", "layout": [0.79, 0.29], "licenses": [],
+      "supplies": [
+        { "material": "reused_clothing", "quantity": 500, "unit": "adet" },
+        { "material": "reused_furniture", "quantity": 20, "unit": "adet" }
+      ],
+      "demands": [
+        { "material": "clothes", "quantity": 8, "unit": "ton", "intended_transformation": "T34" },
+        { "material": "furniture", "quantity": 25, "unit": "adet", "intended_transformation": "T44" }
+      ] },
+    { "id": "university", "name": "Üniversite malzeme araştırma laboratuvarı (temsili)", "short_name": "Üniversite", "org_type": "university", "district": "Merkez", "represents_count": null,
+      "description": "Atık bazlı malzeme araştırması yapan laboratuvar arketipi.", "layout": [0.97, 0.75], "licenses": [],
+      "supplies": [],
+      "demands": [ { "material": "gbf_slag", "quantity": 2, "unit": "ton", "intended_transformation": "T20" } ] },
+    { "id": "biodiesel", "name": "Biyodizel üreticisi (temsili)", "short_name": "Biyodizel", "org_type": "biodiesel_producer", "district": null, "represents_count": null,
+      "description": "Atık yağdan biyodizel üreten lisanslı tesis arketipi.", "layout": [0.03, 0.05], "licenses": [],
+      "supplies": [ { "material": "biodiesel", "quantity": 9000, "unit": "litre" } ],
+      "demands": [ { "material": "oil", "quantity": 12000, "unit": "litre", "intended_transformation": "T11" } ] },
+    { "id": "municipality", "name": "Belediye park-bahçe ve fen işleri", "short_name": "Belediye", "org_type": "municipality", "district": "Merkez", "represents_count": null,
+      "description": "Park bakımı, araç filosu ve yol işleri birimlerinin temsili.", "layout": [0.03, 0.29], "licenses": [],
+      "supplies": [ { "material": "greenwaste", "quantity": 35, "unit": "ton" } ],
+      "demands": [
+        { "material": "biodiesel", "quantity": 6800, "unit": "litre" },
+        { "material": "compost", "quantity": 18, "unit": "ton" },
+        { "material": "recycled_aggregate", "quantity": 300, "unit": "ton" },
+        { "material": "steel_slag", "quantity": 200, "unit": "ton", "intended_transformation": "T21" }
+      ] },
+    { "id": "pellet", "name": "Pelet üreticisi (temsili)", "short_name": "Pelet", "org_type": "pellet_producer", "district": null, "represents_count": null,
+      "description": "Ahşap pelet üreticisi arketipi.", "layout": [0.79, 0.75], "licenses": [],
+      "supplies": [ { "material": "wood_pellets", "quantity": 45, "unit": "ton" } ],
+      "demands": [
+        { "material": "sawdust", "quantity": 12, "unit": "ton", "intended_transformation": "T25", "rejects_contaminants": ["paint", "chemical_treatment"] },
+        { "material": "treated_wood_waste", "quantity": 3, "unit": "ton", "intended_transformation": "T26" }
+      ] },
+    { "id": "panel", "name": "Yonga levha üreticisi (bölge dışı, temsili)", "short_name": "Levha", "org_type": "panel_producer", "district": null, "province": "Karabük dışı (belirtilmedi)", "represents_count": null,
+      "description": "Geri dönüştürülmüş ahşap kullanabilen levha üreticisi arketipi.", "layout": [0.97, 0.52], "licenses": [],
+      "supplies": [ { "material": "particleboard", "quantity": 40, "unit": "m3" } ],
+      "demands": [ { "material": "wood_offcuts", "quantity": 8, "unit": "ton", "intended_transformation": "T27" } ] },
+    { "id": "glass_plant", "name": "Cam ambalaj üreticisi (bölge dışı, temsili)", "short_name": "Cam", "org_type": "glass_plant", "district": null, "province": "Karabük dışı (belirtilmedi)", "represents_count": null,
+      "description": "Cam kırığı kullanan üretici arketipi.", "layout": [0.97, 0.29], "licenses": [],
+      "supplies": [],
+      "demands": [ { "material": "glass_cullet", "quantity": 7, "unit": "ton", "intended_transformation": "T38", "rejects_contaminants": ["ceramics"] } ] },
+    { "id": "paper_mill", "name": "Kâğıt-karton fabrikası (bölge dışı, temsili)", "short_name": "Kâğıt", "org_type": "paper_mill", "district": null, "province": "Karabük dışı (belirtilmedi)", "represents_count": null,
+      "description": "Geri kazanılmış kâğıt kullanan fabrika arketipi.", "layout": [0.97, 0.05], "licenses": [],
+      "supplies": [ { "material": "recycled_board", "quantity": 5, "unit": "ton" } ],
+      "demands": [ { "material": "cardboard", "quantity": 7, "unit": "ton", "intended_transformation": "T39" } ] },
+    { "id": "entrepreneurs", "name": "Genç girişimciler (ileri dönüşüm)", "short_name": "Girişimciler", "org_type": "entrepreneur", "district": "Merkez", "represents_count": 18,
+      "description": "Tekstil ileri dönüşümü yapan genç girişimlerin temsili kümesi.", "layout": [0.60, 0.29], "licenses": [],
+      "supplies": [ { "material": "upcycled", "quantity": 900, "unit": "adet" } ],
+      "demands": [ { "material": "cotton_scraps", "quantity": 5, "unit": "ton", "intended_transformation": "T31" } ] },
+    { "id": "construction", "name": "İnşaat ve altyapı firmaları", "short_name": "İnşaat", "org_type": "construction", "district": "Merkez", "represents_count": 25,
+      "description": "Yapım ve yıkım işleri yapan firmaların temsili kümesi.", "layout": [0.22, 0.96], "licenses": [],
+      "supplies": [
+        { "material": "cd_concrete", "quantity": 500, "unit": "ton", "contaminants": ["gypsum"] },
+        { "material": "cscrap", "quantity": 60, "unit": "ton" }
+      ],
+      "demands": [
+        { "material": "slag_cement", "quantity": 1200, "unit": "ton" },
+        { "material": "recycled_aggregate", "quantity": 100, "unit": "ton" }
+      ] },
+    { "id": "cdw_recycler", "name": "Yıkım atığı geri kazanım tesisi (temsili)", "short_name": "Yıkım Geri Kazanım", "org_type": "cdw_recycler", "district": "Merkez", "represents_count": null,
+      "description": "Beton ve tuğla yıkıntısını agregaya dönüştüren tesis arketipi.", "layout": [0.41, 0.96], "licenses": [],
+      "supplies": [ { "material": "recycled_aggregate", "quantity": 400, "unit": "ton" } ],
+      "demands": [ { "material": "cd_concrete", "quantity": 500, "unit": "ton", "intended_transformation": "T43", "accepts_with_pretreatment": ["gypsum"] } ] }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "_meta": {
+    "description": "DÖNGÜ2053 kaynak kayıtları. Her kayıt yalnızca erişilen içeriğin desteklediği iddiayı taşır.",
+    "accessed_on": "2026-12-12",
+    "review_depth_values": {
+      "search_snippet": "Yalnızca arama sonucu başlığı/özet parçası görüldü; tam metin incelenmedi.",
+      "abstract": "Özet düzeyinde incelendi; tam metin incelenmedi.",
+      "full_text": "Tam metin incelendi."
+    },
+    "warning": "Bu fazdaki tüm kaynaklar arama-sonucu özeti düzeyinde incelenmiştir. Tam metin doğrulaması Faz 03 öncesi yapılmalıdır."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "kind": "regulation",
+      "title": "Commission Decision 2000/532/EC — List of waste (consolidated)",
+      "publisher": "European Commission / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/dec/2000/532/oj/eng",
+      "published": "2000-05-03",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Avrupa Atık Listesi'nin varlığı; tehlikeli atıkların yıldız (*) ile işaretlendiği; listenin 2014/955/EU ile güncellendiği.",
+      "scope": "AB; atık sınıflandırma"
+    },
+    {
+      "id": "S02",
+      "kind": "regulation",
+      "title": "Atık Yönetimi Yönetmeliği (Resmî Gazete 29314, 2 Nisan 2015) — üçüncü taraf kopyası",
+      "publisher": "T.C. Çevre ve Şehircilik Bakanlığı (metin: Lexpera kopyası)",
+      "url": "https://www.lexpera.com.tr/resmi-gazete/metin/atik-yonetimi-yonetmeligi-29314-1",
+      "published": "2015-04-02",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Türkiye atık listesinin yönetmeliğin Ek-4'ünde olduğu; tehlikeli atıkların yıldızla işaretlendiği.",
+      "scope": "Türkiye; atık sınıflandırma. Resmî metin mevzuat.gov.tr üzerinden ayrıca doğrulanmalı."
+    },
+    {
+      "id": "S03",
+      "kind": "regulation",
+      "title": "Council Regulation (EU) No 333/2011 — end-of-waste criteria for iron, steel and aluminium scrap",
+      "publisher": "Council of the EU / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/333/oj",
+      "published": "2011",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Demir-çelik ve alüminyum hurdasının hangi koşullarda atık olmaktan çıktığına dair kriterler (Madde 3, 4; Ek I ve II).",
+      "scope": "AB; demir-çelik ve alüminyum hurdası"
+    },
+    {
+      "id": "S04",
+      "kind": "regulation",
+      "title": "Commission Regulation (EU) No 715/2013 — end-of-waste criteria for copper scrap",
+      "publisher": "European Commission (metin: legislation.gov.uk kopyası)",
+      "url": "https://www.legislation.gov.uk/eur/2013/715",
+      "published": "2013",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Bakır hurdasının atık olmaktan çıkma kriterleri. (İkincil özetteki '%2 yabancı madde' değeri doğrulanmadı, kullanılmadı.)",
+      "scope": "AB; bakır hurdası. Güncel AB metni EUR-Lex'ten doğrulanmalı."
+    },
+    {
+      "id": "S05",
+      "kind": "regulation",
+      "title": "Commission Regulation (EU) No 1179/2012 — end-of-waste criteria for glass cullet",
+      "publisher": "European Commission (metin: legislation.gov.uk kopyası)",
+      "url": "https://www.legislation.gov.uk/eur/2012/1179",
+      "published": "2012",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Cam kırığının cam üretim endüstrisinin teknik gerekliliklerini karşılaması ve her parti için uygunluk beyanı düzenlenmesi.",
+      "scope": "AB; cam kırığı"
+    },
+    {
+      "id": "S06",
+      "kind": "regulation",
+      "title": "Directive 2012/19/EU on waste electrical and electronic equipment (WEEE), consolidated",
+      "publisher": "European Parliament and Council / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/dir/2012/19/oj/eng",
+      "published": "2012-07-04",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "AEEE tanımı; atık hiyerarşisinin (önleme, yeniden kullanıma hazırlama, geri dönüşüm) öncelik sırası olarak uygulanması.",
+      "scope": "AB; elektrikli ve elektronik ekipman atıkları"
+    },
+    {
+      "id": "S07",
+      "kind": "regulation",
+      "title": "Regulation (EC) No 1069/2009 — animal by-products not intended for human consumption",
+      "publisher": "European Parliament and Council / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/1069",
+      "published": "2009-10-21",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Yemek artıklarının (catering waste) çiftlik hayvanlarına yem olarak verilmesine ilişkin yasak (Madde 11).",
+      "scope": "AB; hayvansal yan ürünler. Türkiye karşılığı ayrıca araştırılmalı."
+    },
+    {
+      "id": "S08",
+      "kind": "regulation",
+      "title": "Commission Regulation (EU) 2022/1616 on recycled plastic materials intended to come into contact with foods (consolidated)",
+      "publisher": "European Commission / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/1616/2025-03-16",
+      "published": "2022-09-20",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Gıda temaslı geri dönüştürülmüş plastik için yalnızca uygun bulunmuş teknolojilerin (ör. tüketici sonrası mekanik PET geri dönüşümü) kullanılabilmesi; teknoloji/geri dönüştürücü kaydı.",
+      "scope": "AB; gıda temaslı geri dönüştürülmüş plastik"
+    },
+    {
+      "id": "S09",
+      "kind": "standard",
+      "title": "EN 643 — European list of standard grades of paper and board for recycling",
+      "publisher": "CEN / BSI Knowledge",
+      "url": "https://knowledge.bsigroup.com/products/paper-and-board-european-list-of-standard-grades-of-recovered-paper-and-board",
+      "published": "2014",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Geri dönüşüm için kâğıt ve kartonun standart kalite sınıflarına (gruplar) göre sınıflandırılması.",
+      "scope": "Avrupa; kâğıt-karton geri dönüşümü"
+    },
+    {
+      "id": "S10",
+      "kind": "standard",
+      "title": "ISO 17225-2:2021 Solid biofuels — Fuel specifications and classes — Part 2: Graded wood pellets",
+      "publisher": "ISO",
+      "url": "https://www.iso.org/standard/76088.html",
+      "published": "2021-05",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Pelet hammaddesi kapsamı: işlenmemiş odun, ağaç işleme yan ürünleri ve kalıntıları, kimyasal işlem görmemiş kullanılmış ahşap.",
+      "scope": "Uluslararası; ahşap pelet"
+    },
+    {
+      "id": "S11",
+      "kind": "standard",
+      "title": "EN 15167-1 Ground granulated blast furnace slag for use in concrete, mortar and grout",
+      "publisher": "CEN / BSI Knowledge",
+      "url": "https://knowledge.bsigroup.com/products/ground-granulated-blast-furnace-slag-for-use-in-concrete-mortar-and-grout-definitions-specifications-and-conformity-criteria",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Öğütülmüş granüle yüksek fırın cürufunun (GGBS) betonda katkı olarak kullanımı için kimyasal, fiziksel ve kalite kontrol gereklilikleri.",
+      "scope": "Avrupa; GGBS"
+    },
+    {
+      "id": "S12",
+      "kind": "industry",
+      "title": "Ground granulated blast furnace slag",
+      "publisher": "Mineral Products Association (UK)",
+      "url": "https://mineralproducts.org/Mineral-Products/Slag/Ground-granulated-blast-furnace-slag.aspx",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "GGBS'nin çimentoyla harmanlanarak (CEM II / CEM III olarak) yüksek fırın çimentosu üretiminde kullanılması.",
+      "scope": "Birleşik Krallık; sektör bilgisi"
+    },
+    {
+      "id": "S13",
+      "kind": "technical_note",
+      "title": "Technical Note TN 009 — Steel furnace slag aggregate",
+      "publisher": "VicRoads (Victoria, Avustralya)",
+      "url": "https://www.vicroads.vic.gov.au/~/media/files/technical-documents-new/technical-notes/technical-note-tn-009--steel-furnace-slag-aggregate.pdf",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Çelik fırın cürufunda serbest kirecin su ile reaksiyonu sonucu hacim genleşmesi; kullanım öncesi stok sahasında yaşlandırma önerisi.",
+      "scope": "Avustralya; yol agregası"
+    },
+    {
+      "id": "S14",
+      "kind": "technical_note",
+      "title": "User Guidelines for Waste and Byproduct Materials in Pavement Construction — Steel Slag",
+      "publisher": "U.S. Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/97148/ssa1.cfm",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Serbest kireç ve magnezyanın nemli ortamda genleşmesi; çelik cürufu agregasının fırın ve işleme bazında değerlendirilmesi gerektiği.",
+      "scope": "ABD; yol yapımı"
+    },
+    {
+      "id": "S15",
+      "kind": "technical_report",
+      "title": "Nippon Steel Technical Report No. 109 — steelmaking slag utilisation",
+      "publisher": "Nippon Steel",
+      "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Yol temeli için çelikhane cürufunda buharla yaşlandırma uygulaması; JIS A 5015 kapsamında hacim genleşme oranı kriteri.",
+      "scope": "Japonya; yol temeli"
+    },
+    {
+      "id": "S16",
+      "kind": "peer_reviewed",
+      "title": "Review on steelmaking by-products and their recycling (Journal of Sustainable Metallurgy, 2020)",
+      "publisher": "Springer",
+      "url": "https://link.springer.com/article/10.1007/s40831-020-00306-2",
+      "published": "2020",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Tufal dahil çelik yan ürünleri; BOF cürufunun fosfor içeriğinin sinter/yüksek fırına iç geri dönüşümü sınırlaması.",
+      "scope": "Uluslararası; çelik yan ürünleri"
+    },
+    {
+      "id": "S17",
+      "kind": "patent",
+      "title": "US4177062A — Method for removing oil from mill scale and recovering metallic values therein",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US4177062A/en",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Tufalin %65–75 demir içerdiği (ağırlıklı manyetit); yağ kontaminasyonunun tufalı sinter tesisine geri dönüşüm için kullanılamaz hale getirebildiği.",
+      "scope": "Patent; tufal yağ giderme"
+    },
+    {
+      "id": "S18",
+      "kind": "peer_reviewed",
+      "title": "Assessment of coffee waste in formulation of substrate for oyster mushrooms (Chai et al., Future Foods, 2021)",
+      "publisher": "Monash University research repository",
+      "url": "https://research.monash.edu/en/publications/assessment-of-coffee-waste-in-formulation-of-substrate-for-oyster/",
+      "published": "2021",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Kahve telvesinin Pleurotus substratına katkı olarak kullanımı; %30 (w/w) üzerinde meyve oluşumunun baskılandığı, %20'ye kadar besin bileşiminin anlamlı değişmediği; fenolik ve kafein içeriği.",
+      "scope": "Laboratuvar/pilot ölçek; P. pulmonarius, P. floridanus"
+    },
+    {
+      "id": "S19",
+      "kind": "peer_reviewed",
+      "title": "Spent coffee grounds with olive pruning residues and wheat straw as substrate for oyster mushrooms (PLoS ONE, 2021)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462683",
+      "published": "2021",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Kahve telvesinin buğday sapı ve diğer kalıntılarla karıştırılarak istiridye mantarı üretiminde kullanılması.",
+      "scope": "Lübnan bağlamı; deneysel çalışma"
+    },
+    {
+      "id": "S20",
+      "kind": "peer_reviewed",
+      "title": "Spent mushroom substrate as a sustainable soil amendment and biofertilizer (Agricultural and Food Science, 2025)",
+      "publisher": "Agricultural and Food Science (journal.fi)",
+      "url": "https://journal.fi/afs/article/view/163895",
+      "published": "2025",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Kullanılmış mantar substratının toprak iyileştirici, biyogübre ve turba ikamesi olarak kullanımı.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S21",
+      "kind": "peer_reviewed",
+      "title": "Spent mushroom substrate reuse routes — review (Bioengineered, 2023)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10484051/",
+      "published": "2023",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Kullanılmış mantar substratının kompost, başka mantar türleri için substrat ve hayvan yemi gibi yeniden kullanım yolları.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S22",
+      "kind": "peer_reviewed",
+      "title": "A review of vegetable waste bio-processing techniques in rural areas (Int. J. Recycling of Organic Waste in Agriculture, 2024)",
+      "publisher": "DOAJ",
+      "url": "https://doaj.org/article/501f1e9ecd7f4ee88957b7ab3185634c",
+      "published": "2024-03",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Sebze atıklarının kompostlanması; kabul edilebilir C/N oranı (30–50) ve nem (%50–80) aralıkları.",
+      "scope": "Derleme (173 makale)"
+    },
+    {
+      "id": "S23",
+      "kind": "peer_reviewed",
+      "title": "Vegetable residue valorization review (Frontiers in Soil Science, 2025)",
+      "publisher": "Frontiers",
+      "url": "https://www.frontiersin.org/articles/10.3389/fsoil.2025.1624486/full",
+      "published": "2025",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Yüksek nemli, azotça zengin sebze kalıntılarının aşırı su tutma nedeniyle anaerobik koşullara yol açabildiği.",
+      "scope": "Derleme; küçük üretici sistemleri"
+    },
+    {
+      "id": "S24",
+      "kind": "peer_reviewed",
+      "title": "Bread waste valorization: a review of sustainability aspects and challenges (Frontiers in Sustainable Food Systems, 2024)",
+      "publisher": "Frontiers",
+      "url": "https://www.frontiersin.org/articles/10.3389/fsufs.2024.1334801",
+      "published": "2024-02",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Ekmek atığının değerlendirme yolları ve sürdürülebilirlik zorlukları.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S25",
+      "kind": "peer_reviewed",
+      "title": "Recycling routes for waste bread — chemical and biotechnological valorisation review",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739764",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Atık ekmeğin hayvan yemi ve fermantasyon (etanol, laktik asit vb.) yollarıyla değerlendirilmesi.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S26",
+      "kind": "peer_reviewed",
+      "title": "Current advances and future outlook of heterogeneous catalytic transesterification towards biodiesel production from waste cooking oil (Sustainable Energy & Fuels, 2024)",
+      "publisher": "Royal Society of Chemistry",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2024/se/d3se01564e",
+      "published": "2024",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Atık kızartma yağından transesterifikasyon ile biyodizel üretimi; ürünün EN 14214 / ASTM D6751 standartlarını karşılaması gerekliliği.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S27",
+      "kind": "peer_reviewed",
+      "title": "Recycled waste wood in wood-based panels — review (European Journal of Wood and Wood Products, 2023)",
+      "publisher": "Springer",
+      "url": "https://link.springer.com/10.1007/s00107-023-01937-4",
+      "published": "2023",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Yonga levhanın %100 geri dönüştürülmüş ahşaptan üretilebildiği; kontaminasyonun değişken olduğu, ayıklama ve ön işlemin gerektiği.",
+      "scope": "Derleme; ağırlıklı Avrupa çalışmaları"
+    },
+    {
+      "id": "S28",
+      "kind": "peer_reviewed",
+      "title": "Alternative Wood Raw Material Sources in Particleboard and OSB Production — Challenges and Perspectives (Polymers, 2025)",
+      "publisher": "PubMed Central",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12251666/",
+      "published": "2025",
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Geri dönüştürülmüş ahşabın yonga levha için tamamlayıcı hammadde olarak kullanımı.",
+      "scope": "Derleme"
+    },
+    {
+      "id": "S29",
+      "kind": "institutional_report",
+      "title": "JRC technical proposals for EU end-of-waste criteria for textile waste",
+      "publisher": "European Commission Joint Research Centre",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147954",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Tekstil atığının mekanik, termo-mekanik, fiziksel ve kimyasal geri dönüşümü için AB atık-sonu kriteri önerileri.",
+      "scope": "AB; tekstil"
+    },
+    {
+      "id": "S30",
+      "kind": "institutional_report",
+      "title": "Fate and composition of textile waste in Italy, Czech Republic and Romania (JRC, 2025)",
+      "publisher": "European Commission Joint Research Centre",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC141441",
+      "published": "2025",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Tüketici sonrası tekstil atığının önemli kısmının (çoğunlukla elyaf karışımları ve pamuk ağırlıklı) teknik olarak geri dönüştürülebilir olduğu; kabul edilebilir kalitede ayıklamanın temel koşul olduğu.",
+      "scope": "AB üç ülke örneği"
+    },
+    {
+      "id": "S31",
+      "kind": "institutional_report",
+      "title": "EU Construction & Demolition Waste Management Protocol (2024 update)",
+      "publisher": "European Commission",
+      "url": "https://build-up.ec.europa.eu/en/resources-and-tools/publications/eu-construction-demolition-waste-management-protocol-2024-updated",
+      "published": "2024",
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "İnşaat ve yıkım atığından geri kazanılan malzemelere güvenin kalite güvencesi süreçleriyle sağlanması; yıkım öncesi denetim rehberi. Bağlayıcı değildir.",
+      "scope": "AB; inşaat-yıkım atığı"
+    },
+    {
+      "id": "S32",
+      "kind": "thesis",
+      "title": "İnce agrega yerine kullanılan granüle yüksek fırın cürufunun beton özelliklerine etkisi",
+      "publisher": "YÖK Açık Bilim",
+      "url": "https://acikbilim.yok.gov.tr/handle/20.500.12812/593982",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "abstract",
+      "supports": "Kardemir kaynaklı granüle yüksek fırın cürufunun kum yerine %25–100 oranlarında kullanıldığı; bu çalışmada mekanik ve fiziksel özellikleri olumsuz etkilediği.",
+      "scope": "Karabük kaynaklı cüruf; tek çalışma"
+    },
+    {
+      "id": "S33",
+      "kind": "thesis",
+      "title": "Investigation of the effect of water reducers on the slag-based alkali-activated material",
+      "publisher": "Karabük Üniversitesi Açık Erişim",
+      "url": "https://acikerisim.karabuk.edu.tr/items/22afaa43-7fc0-4996-be92-5841800891f3",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Öğütülmüş yüksek fırın cürufu bazlı alkali-aktive malzemeler üzerine Karabük Üniversitesi araştırması.",
+      "scope": "Karabük Üniversitesi; araştırma ölçeği"
+    },
+    {
+      "id": "S34",
+      "kind": "industry",
+      "title": "Kalundborg Symbiosis — About us",
+      "publisher": "Kalundborg Symbiosis",
+      "url": "https://www.symbiosis.dk/en/om-os/",
+      "published": null,
+      "accessed": "2026-12-12",
+      "review_depth": "search_snippet",
+      "supports": "Endüstriyel simbiyozun dairesel üretim yaklaşımıyla kurumlar arası yan ürün, su ve enerji paylaşımı olarak tanımlanması (mimari ilham; malzeme verisi alınmadı).",
+      "scope": "Danimarka; referans model"
+    }
+  ],
+  "research_todo": [
+    {
+      "topic": "Atık Yönetimi Yönetmeliği Ek-4 atık kodları",
+      "why": "Malzemelere resmî atık kodu atanması. Bu fazda hiçbir malzemeye atık kodu yazılmadı.",
+      "where": "https://www.mevzuat.gov.tr (resmî metin)"
+    },
+    {
+      "topic": "AB Atık Listesi kodlarının malzeme bazında eşlenmesi",
+      "why": "S01 yalnızca özet düzeyinde incelendi.",
+      "where": "https://eur-lex.europa.eu/eli/dec/2000/532/oj/eng"
+    },
+    {
+      "topic": "TÜİK Atık İstatistikleri (resmî bülten)",
+      "why": "Karabük il düzeyi gerçek atık miktarları. Bu fazda hiçbir gerçek miktar kullanılmadı.",
+      "where": "https://data.tuik.gov.tr"
+    },
+    {
+      "topic": "Karabük Belediyesi ve il çevre müdürlüğü verileri",
+      "why": "Pilot ekosistemin gerçek aktörler ve miktarlarla doğrulanması.",
+      "where": "Kurumlarla doğrudan iletişim"
+    },
+    {
+      "topic": "Bayat ekmek ve eski gıdaların yem olarak kullanımına ilişkin Türkiye mevzuatı",
+      "why": "T_bread_feed ilişkisinin yasal koşulları.",
+      "where": "Tarım ve Orman Bakanlığı yem mevzuatı"
+    },
+    {
+      "topic": "Atık bitkisel yağların toplanmasına ilişkin Türkiye mevzuatı",
+      "why": "Atık yağ toplama lisans koşulları.",
+      "where": "https://www.mevzuat.gov.tr"
+    },
+    {
+      "topic": "Park-bahçe atığı, kahve telvesi ve yemek artığı kompostlama kaynakları",
+      "why": "İlgili ilişkiler 'araştırma gerekli' durumunda.",
+      "where": "Hakemli yayınlar, Kompost Tebliği"
+    },
+    {
+      "topic": "HDPE, polyester ve mobilya yeniden kullanım/geri dönüşüm kaynakları",
+      "why": "İlgili ilişkiler kaynaksız; 'araştırma gerekli'.",
+      "where": "JRC, hakemli yayınlar"
+    },
+    {
+      "topic": "Tüm kaynakların tam metin incelemesi",
+      "why": "Bu fazdaki kaynaklar özet/arama düzeyinde incelendi.",
+      "where": "—"
+    }
+  ]
+}

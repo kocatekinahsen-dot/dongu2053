@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { discoverLoops, type RankedLoop } from '../../engine/loops'
-import { FLOWS, materialById, orgById } from '../../data/cityGraph'
+import { getCityData, materialById, orgById } from '../../data/cityGraph'
+import { useCity } from '../../store/useCityData'
 import { fmt1 } from '../../engine/impact'
 import { usePrefersReducedMotion } from '../../lib/hooks'
 
@@ -23,7 +24,7 @@ const pt = (i: number, n: number, r = R) => {
 }
 
 function pickLoop(loops: RankedLoop[], materialId: string): RankedLoop | null {
-  const ids = new Set(FLOWS.filter((f) => f.materialId === materialId).map((f) => f.id))
+  const ids = new Set(getCityData().flows.filter((f) => f.materialId === materialId).map((f) => f.id))
   const loop = loops.find((l) => l.flowIds.some((id) => ids.has(id)))
   if (!loop) return null
   // Döngüyü seçilen malzemenin çıktığı düğümden başlat
@@ -35,7 +36,7 @@ function pickLoop(loops: RankedLoop[], materialId: string): RankedLoop | null {
 function LoopDrawing({ loop, step, onStep }: { loop: RankedLoop; step: number; onStep: (i: number) => void }) {
   const reduced = usePrefersReducedMotion()
   const n = loop.nodeIds.length
-  const flows = loop.flowIds.map((id) => FLOWS.find((f) => f.id === id)!)
+  const flows = loop.flowIds.map((id) => getCityData().flows.find((f) => f.id === id)!)
   const a0 = pt(step, n)
   const a1 = pt((step + 1) % n, n)
   const arc = `M${a0.x} ${a0.y} A${R} ${R} 0 0 1 ${a1.x} ${a1.y}`
@@ -93,12 +94,13 @@ function LoopDrawing({ loop, step, onStep }: { loop: RankedLoop; step: number; o
 }
 
 export function LoopJourney() {
-  const { loops } = useMemo(() => discoverLoops({ maxLength: 6 }), [])
+  const city = useCity()
+  const { loops } = useMemo(() => discoverLoops({ maxLength: 6, flows: city.flows, nodeIds: city.organizations.map((o) => o.id) }), [city])
   const [choice, setChoice] = useState(0)
   const [step, setStep] = useState(0)
   const loop = useMemo(() => pickLoop(loops, CHOICES[choice].material), [loops, choice])
 
-  const flow = loop ? FLOWS.find((f) => f.id === loop.flowIds[step]) : undefined
+  const flow = loop ? city.flows.find((f) => f.id === loop.flowIds[step]) : undefined
   const mat = flow ? materialById(flow.materialId) : undefined
 
   return (

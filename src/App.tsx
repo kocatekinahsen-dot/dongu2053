@@ -5,6 +5,7 @@ import { SiteLayout } from './components/site/SiteLayout'
 import { AppLayout } from './components/app/AppLayout'
 import { ALL_MODULES } from './modules/registry'
 import ModulePage, { NotFound } from './pages/app/ModulePage'
+import { ensureCityData } from './store/useCityData'
 
 const Kaynak = lazy(() => import('./pages/site/Kaynak'))
 const Donguler = lazy(() => import('./pages/site/Donguler'))
@@ -51,6 +52,10 @@ function LegacyRedirect() {
 const Loading = () => <div className="min-h-[60vh]" aria-busy="true" />
 
 export default function App() {
+  // Şehir verisini bir kez yükle (http modunda backend, aksi halde yerel demo)
+  useEffect(() => {
+    void ensureCityData()
+  }, [])
   return (
     <BrowserRouter>
       <ScrollTop />

@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './Sidebar'
 import { Topbar } from './Topbar'
+import { DataModeNotice } from '../ui/DataModeNotice'
 
 export function AppLayout() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -25,6 +26,7 @@ export function AppLayout() {
           </motion.main>
         </AnimatePresence>
       </div>
+      <DataModeNotice />
     </div>
   )
 }

@@ -13,12 +13,24 @@ export type ProvenanceKind =
   | 'computed' // simülasyon verisinden algoritmik olarak hesaplandı
   | 'demo' // hazır demo örneği (ör. örnek pasaport)
   | 'assumption' // gösterim amaçlı varsayım / katsayı
+  | 'user' // kullanıcı beyanı (doğrulanmamış)
+  | 'ai' // AI çıkarımı — asla otomatik doğrulanmış sayılmaz
+  | 'unknown' // kökeni bilinmiyor
+
+/** Backend'in 7 düzeyli köken sözlüğü (Faz 02) */
+export type ProvenanceStatus = 'VERIFIED' | 'USER_PROVIDED' | 'AI_EXTRACTED' | 'CALCULATED' | 'SIMULATED' | 'ASSUMED' | 'UNKNOWN'
 
 export interface DataProvenance {
   kind: ProvenanceKind
   source: string
   note?: string
   updatedAt?: string
+  /** Backend köken düzeyi (varsa) */
+  status?: ProvenanceStatus
+  /** Hesaplanan verinin etkin güveni: girdilerinin en zayıfı (ör. CALCULATED ← SIMULATED = SIMULATED) */
+  effectiveStatus?: ProvenanceStatus
+  derivedFrom?: ProvenanceStatus[]
+  sourceIds?: string[]
 }
 
 export type ResourceCategory = 'organic' | 'metal' | 'industrial' | 'textile' | 'electronic'
@@ -64,7 +76,7 @@ export interface Material {
   id: string
   name: string
   category: ResourceCategory
-  unit: 'ton' | 'kg' | 'litre' | 'adet' | 'MWh'
+  unit: 'ton' | 'kg' | 'litre' | 'adet' | 'MWh' | 'm3'
   /** Temsili birim değer (TL / birim) — varsayım */
   unitValueTRY: number
 }

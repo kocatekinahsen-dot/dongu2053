@@ -3,7 +3,8 @@ import { Cpu, Feather, Gauge } from 'lucide-react'
 import { PageHeader } from '../../components/app/AppLayout'
 import { ProvenanceBadge } from '../../components/ui/Provenance'
 import { CategoryLegend } from '../../components/app/ResourceNetwork'
-import { FLOWS, MATERIALS, ORGANIZATIONS, SIM, materialById, orgById } from '../../data/cityGraph'
+import { SIM, materialById, orgById } from '../../data/cityGraph'
+import { useCity, useCityData } from '../../store/useCityData'
 import { DEMO_PASSPORT, NEIGHBORHOODS } from '../../data/demo'
 import { CATEGORY_META, VERIFICATION_META } from '../../domain/categories'
 import { CO2_PER_TON, IMPACT_ASSUMPTION, flowCo2, flowValue, fmt1, fmtTRY } from '../../engine/impact'
@@ -15,15 +16,16 @@ export function FlowsPage() {
   const active = useAppStore((s) => s.activeCategories)
   const toggle = useAppStore((s) => s.toggleCategory)
   const [sort, setSort] = useState<'value' | 'co2'>('value')
+  const city = useCity()
   const rows = useMemo(
     () =>
-      FLOWS.map((f) => {
+      city.flows.map((f) => {
         const m = materialById(f.materialId)
         return { f, m, value: flowValue(f, m), co2: flowCo2(f, m) }
       })
         .filter((r) => active.includes(r.m.category))
         .sort((a, b) => b[sort] - a[sort]),
-    [active, sort],
+    [active, sort, city],
   )
   return (
     <div>
@@ -94,20 +96,24 @@ export function LeaguePage() {
 }
 
 export function DataSourcesPage() {
+  const { organizations: ORGANIZATIONS, flows: FLOWS, materials: MATERIALS } = useCity()
+  const status = useCityData((s) => s.status)
+  const live = status === 'live'
   const items: { name: string; kind: ProvenanceKind; source: string; count: string }[] = [
-    { name: 'Aktörler (Organization)', kind: 'simulation', source: SIM.source, count: `${ORGANIZATIONS.length} kayıt` },
-    { name: 'Kaynak akışları (ResourceFlow)', kind: 'simulation', source: SIM.source, count: `${FLOWS.length} kayıt` },
+    { name: 'Aktörler (Organization)', kind: 'simulation', source: live ? 'Backend · Karabük pilot senaryosu v0.2 (temsili)' : SIM.source, count: `${ORGANIZATIONS.length} kayıt` },
+    { name: 'Kaynak akışları (ResourceFlow)', kind: live ? 'computed' : 'simulation', source: live ? 'Backend · simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme' : SIM.source, count: `${FLOWS.length} kayıt` },
     { name: 'Malzemeler ve birim değerler (Material)', kind: 'assumption', source: 'Temsili piyasa değerleri', count: `${MATERIALS.length} kayıt` },
     { name: 'Karbon katsayıları', kind: 'assumption', source: IMPACT_ASSUMPTION.source, count: `${Object.keys(CO2_PER_TON).length} kategori` },
     { name: 'Döngüler (CircularLoop)', kind: 'computed', source: 'Johnson algoritması · tarayıcıda', count: 'Çalışma anında' },
     { name: 'KPI değerleri', kind: 'computed', source: 'Akışlardan türetilir', count: '6 gösterge' },
     { name: 'Örnek atık pasaportu', kind: 'demo', source: DEMO_PASSPORT.provenance.source, count: '1 kayıt' },
     { name: 'Mahalle ligi', kind: 'simulation', source: SIM.source, count: `${NEIGHBORHOODS.length} mahalle` },
-    { name: 'Gerçek kurum verisi', kind: 'real', source: 'Henüz bağlı değil — Faz 2 veri ortaklıkları', count: '0 kayıt' },
+    { name: 'Malzeme bilgi tabanı (kaynaklı)', kind: live ? 'real' : 'unknown', source: live ? 'Backend · /api/v1/materials · kaynaklar /api/v1/data-sources' : 'Backend bağlı değil', count: live ? 'API’de' : '—' },
+    { name: 'Gerçek kurum verisi', kind: 'real', source: 'Henüz bağlı değil — veri ortaklıkları', count: '0 kayıt' },
   ]
   return (
     <div className="max-w-5xl">
-      <PageHeader eyebrow="Sistem · Prototip" title="Veri Kaynakları" desc="Platformdaki her sayı, türünü taşıyan bir rozetle gösterilir. Gerçek, simülasyon, hesaplanan ve varsayım verisi asla karışmaz." right={<span className="chip text-cyan border-cyan/30">API modu: {apiMode.toUpperCase()}</span>} />
+      <PageHeader eyebrow="Sistem · Prototip" title="Veri Kaynakları" desc="Platformdaki her sayı, türünü taşıyan bir rozetle gösterilir. Gerçek, simülasyon, hesaplanan ve varsayım verisi asla karışmaz." right={<span className="chip text-cyan border-cyan/30">API modu: {apiMode.toUpperCase()} · {status === 'live' ? 'CANLI' : status === 'fallback' ? 'DEMO (BAĞLANTI YOK)' : status === 'loading' ? 'YÜKLENİYOR' : 'DEMO'}</span>} />
       <div className="panel divide-y divide-line">
         {items.map((it) => (
           <div key={it.name} className="flex flex-wrap items-center gap-3 p-4">

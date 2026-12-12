@@ -7,7 +7,7 @@ import { ProvenanceBadge } from '../../components/ui/Provenance'
 import { useCityGraph } from '../../services/hooks'
 import { api } from '../../services/api'
 import type { LoopDiscoveryOutput, RankedLoop } from '../../engine/loops'
-import { FLOWS, materialById, orgById } from '../../data/cityGraph'
+import { getCityData, materialById, orgById } from '../../data/cityGraph'
 import { CATEGORY_META, SECTOR_META, VERIFICATION_META } from '../../domain/categories'
 import { fmt1, fmtInt, fmtTRY } from '../../engine/impact'
 import type { ResourceCategory } from '../../domain/types'
@@ -245,7 +245,7 @@ function ConfidenceDots({ v }: { v: number }) {
 }
 
 function LoopDetails({ loop, step, phase }: { loop: RankedLoop; step: number; phase: Phase }) {
-  const flows = loop.flowIds.map((id) => FLOWS.find((f) => f.id === id)!)
+  const flows = loop.flowIds.map((id) => getCityData().flows.find((f) => f.id === id)!)
   const sectors = [...new Set(loop.nodeIds.map((id) => SECTOR_META[orgById(id).sector].label))]
   return (
     <div>

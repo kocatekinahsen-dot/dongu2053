@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
-import { FLOWS, materialById, orgById } from '../../data/cityGraph'
+import { hasMaterial, materialById, orgById, resolveMaterialId } from '../../data/cityGraph'
+import { useCity } from '../../store/useCityData'
 import { discoverLoops } from '../../engine/loops'
 import { CATEGORY_META, VERIFICATION_META } from '../../domain/categories'
 import { fmtTRY } from '../../engine/impact'
@@ -68,7 +69,10 @@ export default function Kaynak() {
   const [ai, setAi] = useState<PassportAnalysisResponse | null>(null)
   const input = useRef<HTMLInputElement>(null)
   const resultRef = useRef<HTMLDivElement>(null)
-  const { loops } = useMemo(() => discoverLoops({ maxLength: 6 }), [])
+  const city = useCity()
+  const { loops } = useMemo(() => discoverLoops({ maxLength: 6, flows: city.flows, nodeIds: city.organizations.map((o) => o.id) }), [city])
+  // Etkin şehir verisinde karşılığı olan malzemeler (backend ve demo kimlikleri eşlenir)
+  const pickable = useMemo(() => PICKABLE.filter((id) => hasMaterial(id) && city.flows.some((f) => f.materialId === resolveMaterialId(id))), [city])
 
   useEffect(() => () => { if (url) URL.revokeObjectURL(url) }, [url])
 
@@ -96,13 +100,13 @@ export default function Kaynak() {
     api.analyzeMaterial({ mode: isImg ? 'photo' : 'report', file: f }).then(setAi)
   }
 
-  const textMatches = mode === 'yaz' ? matchWords(text) : []
+  const textMatches = mode === 'yaz' ? matchWords(text).filter(hasMaterial) : []
   const pick = (id: string) => {
     setMaterial(id)
     setTimeout(() => resultRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80)
   }
 
-  const uses = material ? FLOWS.filter((f) => f.materialId === material) : []
+  const uses = material ? city.flows.filter((f) => f.materialId === resolveMaterialId(material)) : []
   const loop = material ? loops.find((l) => l.flowIds.some((id) => uses.some((u) => u.id === id))) : undefined
   const mat = material ? materialById(material) : null
 
@@ -140,7 +144,7 @@ export default function Kaynak() {
                   textMatches.length ? (
                     <Picker ids={textMatches} value={material} onPick={pick} title="Yazdıklarında bunları gördük. Hangisi?" />
                   ) : (
-                    <Picker ids={PICKABLE} value={material} onPick={pick} title="Tanıdık bir kelime bulamadık. Listeden en yakınını seç:" />
+                    <Picker ids={pickable} value={material} onPick={pick} title="Tanıdık bir kelime bulamadık. Listeden en yakınını seç:" />
                   )
                 )}
               </>
@@ -167,7 +171,7 @@ export default function Kaynak() {
                 </button>
                 {err && <p className="mt-3 text-vermilion">{err}</p>}
                 {file && (
-                  <Picker ids={PICKABLE} value={material} onPick={pick}
+                  <Picker ids={pickable} value={material} onPick={pick}
                     title={mode === 'foto' ? 'Hangisine benziyor? Otomatik görsel tanıma henüz bağlı değil; en yakınını sen seç.' : 'Belge hangi malzemeyle ilgili?'} />
                 )}
               </>

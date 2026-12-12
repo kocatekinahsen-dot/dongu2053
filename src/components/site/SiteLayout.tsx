@@ -4,6 +4,7 @@ import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { Logo } from '../brand/Logo'
 import { useAppStore } from '../../store/useAppStore'
 import { ROLES } from '../../domain/roles'
+import { DataModeNotice } from '../ui/DataModeNotice'
 
 export const MAIN_NAV = [
   { to: '/', label: 'Ana Sayfa' },
@@ -143,6 +144,7 @@ export function SiteLayout() {
       <SiteHeader tone={iron ? 'iron' : 'paper'} />
       <Outlet />
       <SiteFooter />
+      <DataModeNotice />
     </div>
   )
 }

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { NEIGHBORHOODS } from '../../data/demo'
-import { FLOWS, materialById, orgById } from '../../data/cityGraph'
+import { materialById, orgById } from '../../data/cityGraph'
+import { useCity } from '../../store/useCityData'
 
 /** Topluluk — mahalle ligi, okullar, gençlik Ar-Ge. Kart yok; yazı satırları. */
 
@@ -27,7 +28,7 @@ const WAYS = [
 
 export default function Topluluk() {
   const league = NEIGHBORHOODS.map((n) => ({ ...n, score: Math.round(n.prevention * 0.4 + n.reuse * 0.3 + n.verifiedRecovery * 0.3) })).sort((a, b) => b.score - a.score)
-  const open = FLOWS.filter((f) => f.verification === 'hypothesis')
+  const open = useCity().flows.filter((f) => f.verification === 'hypothesis')
 
   return (
     <div className="pt-28 md:pt-36">

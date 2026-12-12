@@ -34,7 +34,7 @@ function CityDashboard({ roleLabel }: { roleLabel?: string }) {
   const [loop, setLoop] = useState<RankedLoop | null>(null)
 
   const loops = out?.loops ?? []
-  const kpi = useMemo(() => computeCityKpis(loops.length), [loops.length])
+  const kpi = useMemo(() => computeCityKpis(loops.length), [loops.length, data])
   const featured = loops.slice(0, 6)
   const league = [...NEIGHBORHOODS].map((n) => ({ ...n, score: Math.round(n.prevention * 0.4 + n.reuse * 0.3 + n.verifiedRecovery * 0.3) })).sort((a, b) => b.score - a.score)
 

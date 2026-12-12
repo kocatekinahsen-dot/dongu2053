@@ -1,0 +1,3155 @@
+{
+ "organizations": [
+  {
+   "id": "bakery",
+   "name": "Fırın kümesi",
+   "shortName": "Fırınlar",
+   "sector": "producer",
+   "orgType": "bakery",
+   "representsCount": 30,
+   "description": "Ekmek fırınlarının temsili kümesi.",
+   "provides": [
+    "Bayat ekmek"
+   ],
+   "needs": [],
+   "layout": {
+    "x": 0.41,
+    "y": 0.29
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "biodiesel",
+   "name": "Biyodizel üreticisi (temsili)",
+   "shortName": "Biyodizel",
+   "sector": "producer",
+   "orgType": "biodiesel_producer",
+   "representsCount": null,
+   "description": "Atık yağdan biyodizel üreten lisanslı tesis arketipi.",
+   "provides": [
+    "Biyodizel"
+   ],
+   "needs": [
+    "Kullanılmış kızartma yağı"
+   ],
+   "layout": {
+    "x": 0.03,
+    "y": 0.05
+   },
+   "province": "Karabük",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "cafes",
+   "name": "Kafe kümesi (Merkez ve kampüs çevresi)",
+   "shortName": "Kafeler",
+   "sector": "cafe",
+   "orgType": "cafe",
+   "representsCount": 45,
+   "description": "Kafe işletmelerinin temsili kümesi.",
+   "provides": [
+    "Cam kırığı",
+    "Kahve telvesi",
+    "Karton ve oluklu mukavva",
+    "Kullanılmış kızartma yağı"
+   ],
+   "needs": [
+    "Taze tarım ürünü"
+   ],
+   "layout": {
+    "x": 0.22,
+    "y": 0.05
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "carpentry",
+   "name": "Marangoz atölyeleri",
+   "shortName": "Marangozlar",
+   "sector": "producer",
+   "orgType": "carpentry",
+   "representsCount": 20,
+   "description": "Mobilya ve doğrama atölyelerinin temsili kümesi.",
+   "provides": [
+    "Ahşap kırpıntıları (işlem görmemiş)",
+    "Ahşap talaşı",
+    "Boyalı / kaplamalı ahşap atığı"
+   ],
+   "needs": [
+    "Yonga levha"
+   ],
+   "layout": {
+    "x": 0.79,
+    "y": 0.52
+   },
+   "province": "Karabük",
+   "district": "Safranbolu",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "cdw_recycler",
+   "name": "Yıkım atığı geri kazanım tesisi (temsili)",
+   "shortName": "Yıkım Geri Kazanım",
+   "sector": "recycling",
+   "orgType": "cdw_recycler",
+   "representsCount": null,
+   "description": "Beton ve tuğla yıkıntısını agregaya dönüştüren tesis arketipi.",
+   "provides": [
+    "Geri kazanılmış agrega"
+   ],
+   "needs": [
+    "Beton ve tuğla yıkıntısı"
+   ],
+   "layout": {
+    "x": 0.41,
+    "y": 0.96
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "cement",
+   "name": "Çimento üreticisi (temsili arketip)",
+   "shortName": "Çimento",
+   "sector": "factory",
+   "orgType": "cement_plant",
+   "representsCount": null,
+   "description": "Cüruflu çimento üretebilen tesis arketipi. Gerçek tesis verisi değildir.",
+   "provides": [
+    "Cüruflu çimento (CEM II / CEM III)"
+   ],
+   "needs": [
+    "Granüle yüksek fırın cürufu"
+   ],
+   "layout": {
+    "x": 0.6,
+    "y": 0.96
+   },
+   "province": "Karabük",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "citizens",
+   "name": "Haneler (Merkez mahalleleri)",
+   "shortName": "Haneler",
+   "sector": "citizen",
+   "orgType": "household",
+   "representsCount": 1200,
+   "description": "Gönüllü hanelerin temsili kümesi.",
+   "provides": [
+    "Kullanılmış bilgisayar",
+    "Kullanılmış giysi",
+    "Kullanılmış kızartma yağı",
+    "Kullanılmış mobilya",
+    "Kullanılmış telefon",
+    "PET şişe"
+   ],
+   "needs": [
+    "Onarılmış mobilya",
+    "Yenilenmiş cihaz"
+   ],
+   "layout": {
+    "x": 0.03,
+    "y": 0.52
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "compost",
+   "name": "Kompost tesisi",
+   "shortName": "Kompost",
+   "sector": "recycling",
+   "orgType": "composting_facility",
+   "representsCount": null,
+   "description": "Organik atıkları kontrollü kompostlayan tesis arketipi.",
+   "provides": [
+    "Kompost"
+   ],
+   "needs": [
+    "Kullanılmış mantar yetiştirme ortamı",
+    "Park ve bahçe atığı",
+    "Sebze ve meyve artıkları",
+    "Yemek artığı (mutfak/catering)"
+   ],
+   "layout": {
+    "x": 0.22,
+    "y": 0.52
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "construction",
+   "name": "İnşaat ve altyapı firmaları",
+   "shortName": "İnşaat",
+   "sector": "factory",
+   "orgType": "construction",
+   "representsCount": 25,
+   "description": "Yapım ve yıkım işleri yapan firmaların temsili kümesi.",
+   "provides": [
+    "Beton ve tuğla yıkıntısı",
+    "İnşaat kaynaklı metal hurda"
+   ],
+   "needs": [
+    "Cüruflu çimento (CEM II / CEM III)",
+    "Geri kazanılmış agrega"
+   ],
+   "layout": {
+    "x": 0.22,
+    "y": 0.96
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "entrepreneurs",
+   "name": "Genç girişimciler (ileri dönüşüm)",
+   "shortName": "Girişimciler",
+   "sector": "entrepreneur",
+   "orgType": "entrepreneur",
+   "representsCount": 18,
+   "description": "Tekstil ileri dönüşümü yapan genç girişimlerin temsili kümesi.",
+   "provides": [
+    "İleri dönüşüm tekstil ürünü"
+   ],
+   "needs": [
+    "Pamuklu kumaş kırpıntıları"
+   ],
+   "layout": {
+    "x": 0.6,
+    "y": 0.29
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "farmers",
+   "name": "Çiftçi kooperatifi (Eflani–Ovacık–Yenice)",
+   "shortName": "Çiftçiler",
+   "sector": "farm",
+   "orgType": "farm",
+   "representsCount": 80,
+   "description": "Sebze ve hayvancılık yapan üreticilerin temsili kümesi.",
+   "provides": [
+    "Taze tarım ürünü"
+   ],
+   "needs": [
+    "Bayat ekmek",
+    "Kompost",
+    "Yemek artığı (mutfak/catering)"
+   ],
+   "layout": {
+    "x": 0.41,
+    "y": 0.52
+   },
+   "province": "Karabük",
+   "district": "Eflani",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "glass_plant",
+   "name": "Cam ambalaj üreticisi (bölge dışı, temsili)",
+   "shortName": "Cam",
+   "sector": "factory",
+   "orgType": "glass_plant",
+   "representsCount": null,
+   "description": "Cam kırığı kullanan üretici arketipi.",
+   "provides": [],
+   "needs": [
+    "Cam kırığı"
+   ],
+   "layout": {
+    "x": 0.97,
+    "y": 0.29
+   },
+   "province": "Karabük dışı (belirtilmedi)",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "hotels",
+   "name": "Safranbolu konaklama tesisleri",
+   "shortName": "Oteller",
+   "sector": "hotel",
+   "orgType": "hotel",
+   "representsCount": 12,
+   "description": "Konaklama tesislerinin temsili kümesi.",
+   "provides": [
+    "Cam kırığı",
+    "Eski çarşaf ve havlu",
+    "Sebze ve meyve artıkları",
+    "Yemek artığı (mutfak/catering)"
+   ],
+   "needs": [
+    "Ahşap pelet",
+    "Taze tarım ürünü",
+    "İleri dönüşüm tekstil ürünü"
+   ],
+   "layout": {
+    "x": 0.6,
+    "y": 0.05
+   },
+   "province": "Karabük",
+   "district": "Safranbolu",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "metalworks",
+   "name": "Metal işleme atölyeleri (OSB)",
+   "shortName": "Metal Atölye",
+   "sector": "factory",
+   "orgType": "metalworks",
+   "representsCount": 30,
+   "description": "Talaşlı imalat yapan küçük ve orta ölçekli atölyelerin temsili kümesi.",
+   "provides": [
+    "Alüminyum hurdası",
+    "Bakır hurdası",
+    "Metal talaşı (çelik işleme)"
+   ],
+   "needs": [
+    "Çelik ürün (sac/profil)"
+   ],
+   "layout": {
+    "x": 0.6,
+    "y": 0.75
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "municipality",
+   "name": "Belediye park-bahçe ve fen işleri",
+   "shortName": "Belediye",
+   "sector": "municipality",
+   "orgType": "municipality",
+   "representsCount": null,
+   "description": "Park bakımı, araç filosu ve yol işleri birimlerinin temsili.",
+   "provides": [
+    "Park ve bahçe atığı"
+   ],
+   "needs": [
+    "Biyodizel",
+    "Geri kazanılmış agrega",
+    "Kompost",
+    "Çelik üretim cürufu (BOF/EAF)"
+   ],
+   "layout": {
+    "x": 0.03,
+    "y": 0.29
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "mushroom",
+   "name": "Mantar üreticisi",
+   "shortName": "Mantar",
+   "sector": "producer",
+   "orgType": "mushroom_producer",
+   "representsCount": null,
+   "description": "İstiridye mantarı üreticisi arketipi.",
+   "provides": [
+    "Kullanılmış mantar yetiştirme ortamı",
+    "İstiridye mantarı"
+   ],
+   "needs": [
+    "Kahve telvesi"
+   ],
+   "layout": {
+    "x": 0.22,
+    "y": 0.29
+   },
+   "province": "Karabük",
+   "district": "Safranbolu",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "panel",
+   "name": "Yonga levha üreticisi (bölge dışı, temsili)",
+   "shortName": "Levha",
+   "sector": "factory",
+   "orgType": "panel_producer",
+   "representsCount": null,
+   "description": "Geri dönüştürülmüş ahşap kullanabilen levha üreticisi arketipi.",
+   "provides": [
+    "Yonga levha"
+   ],
+   "needs": [
+    "Ahşap kırpıntıları (işlem görmemiş)"
+   ],
+   "layout": {
+    "x": 0.97,
+    "y": 0.52
+   },
+   "province": "Karabük dışı (belirtilmedi)",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "paper_mill",
+   "name": "Kâğıt-karton fabrikası (bölge dışı, temsili)",
+   "shortName": "Kâğıt",
+   "sector": "factory",
+   "orgType": "paper_mill",
+   "representsCount": null,
+   "description": "Geri kazanılmış kâğıt kullanan fabrika arketipi.",
+   "provides": [
+    "Geri dönüştürülmüş karton"
+   ],
+   "needs": [
+    "Karton ve oluklu mukavva"
+   ],
+   "layout": {
+    "x": 0.97,
+    "y": 0.05
+   },
+   "province": "Karabük dışı (belirtilmedi)",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "pellet",
+   "name": "Pelet üreticisi (temsili)",
+   "shortName": "Pelet",
+   "sector": "producer",
+   "orgType": "pellet_producer",
+   "representsCount": null,
+   "description": "Ahşap pelet üreticisi arketipi.",
+   "provides": [
+    "Ahşap pelet"
+   ],
+   "needs": [
+    "Ahşap talaşı",
+    "Boyalı / kaplamalı ahşap atığı"
+   ],
+   "layout": {
+    "x": 0.79,
+    "y": 0.75
+   },
+   "province": "Karabük",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "recycling",
+   "name": "Yetkili atık toplama ve ayrıştırma tesisi",
+   "shortName": "Geri Kazanım",
+   "sector": "recycling",
+   "orgType": "licensed_collector",
+   "representsCount": null,
+   "description": "Lisanslı toplama-ayrıştırma ve AEEE işleme tesisi arketipi.",
+   "provides": [
+    "Cam kırığı",
+    "Demir-çelik hurdası",
+    "Geri kazanılmış elektronik bileşen",
+    "Karton ve oluklu mukavva",
+    "rPET pul"
+   ],
+   "needs": [
+    "Alüminyum hurdası",
+    "Arızalı elektronik eşya (AEEE)",
+    "Bakır hurdası",
+    "Cam kırığı",
+    "Karton ve oluklu mukavva",
+    "Metal talaşı (çelik işleme)",
+    "PET şişe",
+    "İnşaat kaynaklı metal hurda"
+   ],
+   "layout": {
+    "x": 0.41,
+    "y": 0.75
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "repair",
+   "name": "Elektronik tamir atölyeleri",
+   "shortName": "Tamir",
+   "sector": "entrepreneur",
+   "orgType": "electronics_repair",
+   "representsCount": 8,
+   "description": "Bilgisayar ve telefon onarım atölyelerinin temsili kümesi.",
+   "provides": [
+    "Yenilenmiş cihaz"
+   ],
+   "needs": [
+    "Geri kazanılmış elektronik bileşen",
+    "Kullanılmış telefon"
+   ],
+   "layout": {
+    "x": 0.6,
+    "y": 0.52
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "restaurants",
+   "name": "Restoran kümesi",
+   "shortName": "Restoranlar",
+   "sector": "cafe",
+   "orgType": "restaurant",
+   "representsCount": 60,
+   "description": "Restoran ve lokantaların temsili kümesi.",
+   "provides": [
+    "Cam kırığı",
+    "Kullanılmış kızartma yağı",
+    "Sebze ve meyve artıkları",
+    "Yemek artığı (mutfak/catering)"
+   ],
+   "needs": [
+    "Taze tarım ürünü",
+    "İstiridye mantarı"
+   ],
+   "layout": {
+    "x": 0.41,
+    "y": 0.05
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "schools",
+   "name": "Okullar",
+   "shortName": "Okullar",
+   "sector": "school",
+   "orgType": "school",
+   "representsCount": 60,
+   "description": "İlk ve ortaöğretim kurumlarının temsili kümesi.",
+   "provides": [
+    "Arızalı elektronik eşya (AEEE)",
+    "Karton ve oluklu mukavva",
+    "PET şişe",
+    "Yemek artığı (mutfak/catering)"
+   ],
+   "needs": [
+    "Ahşap pelet",
+    "Kullanılmış bilgisayar",
+    "Taze tarım ürünü"
+   ],
+   "layout": {
+    "x": 0.03,
+    "y": 0.75
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "social",
+   "name": "Sosyal yardım kuruluşu (eşya bankası)",
+   "shortName": "Eşya Bankası",
+   "sector": "municipality",
+   "orgType": "social_aid",
+   "representsCount": null,
+   "description": "Giysi ve eşya bağışlarını ihtiyaç sahiplerine ulaştıran kuruluş arketipi.",
+   "provides": [
+    "Onarılmış mobilya",
+    "Yeniden kullanılan giysi"
+   ],
+   "needs": [
+    "Kullanılmış giysi",
+    "Kullanılmış mobilya"
+   ],
+   "layout": {
+    "x": 0.79,
+    "y": 0.29
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "steel",
+   "name": "Entegre demir-çelik tesisi (temsili arketip)",
+   "shortName": "Demir-Çelik",
+   "sector": "factory",
+   "orgType": "steel_plant",
+   "representsCount": null,
+   "description": "Ağır sanayi arketipi. Gerçek bir tesisin üretim veya atık verisi DEĞİLDİR.",
+   "provides": [
+    "Granüle yüksek fırın cürufu",
+    "Tufal",
+    "Çelik üretim cürufu (BOF/EAF)",
+    "Çelik ürün (sac/profil)"
+   ],
+   "needs": [
+    "Demir-çelik hurdası"
+   ],
+   "layout": {
+    "x": 0.79,
+    "y": 0.96
+   },
+   "province": "Karabük",
+   "district": null,
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "textile",
+   "name": "Konfeksiyon atölyeleri",
+   "shortName": "Tekstil",
+   "sector": "producer",
+   "orgType": "textile_workshop",
+   "representsCount": 15,
+   "description": "Konfeksiyon ve onarım atölyelerinin temsili kümesi.",
+   "provides": [
+    "Karton ve oluklu mukavva",
+    "Pamuklu kumaş kırpıntıları",
+    "Polyester kumaş artıkları"
+   ],
+   "needs": [
+    "Eski çarşaf ve havlu",
+    "Geri dönüştürülmüş karton"
+   ],
+   "layout": {
+    "x": 0.79,
+    "y": 0.05
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  },
+  {
+   "id": "university",
+   "name": "Üniversite malzeme araştırma laboratuvarı (temsili)",
+   "shortName": "Üniversite",
+   "sector": "university",
+   "orgType": "university",
+   "representsCount": null,
+   "description": "Atık bazlı malzeme araştırması yapan laboratuvar arketipi.",
+   "provides": [],
+   "needs": [
+    "Granüle yüksek fırın cürufu"
+   ],
+   "layout": {
+    "x": 0.97,
+    "y": 0.75
+   },
+   "province": "Karabük",
+   "district": "Merkez",
+   "provenance": {
+    "status": "SIMULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [],
+    "kind": "simulation",
+    "label": "Simülasyon",
+    "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+    "source_ids": [],
+    "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+    "updatedAt": "2026-12-12"
+   }
+  }
+ ],
+ "flows": [
+  {
+   "id": "F42-1",
+   "from": "repair",
+   "to": "citizens",
+   "materialId": "repaired",
+   "monthlyQuantity": 70.0,
+   "unit": "adet",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F49-2",
+   "from": "social",
+   "to": "citizens",
+   "materialId": "reused_furniture",
+   "monthlyQuantity": 20.0,
+   "unit": "adet",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F37-3",
+   "from": "farmers",
+   "to": "cafes",
+   "materialId": "produce",
+   "monthlyQuantity": 6.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F37-4",
+   "from": "farmers",
+   "to": "restaurants",
+   "materialId": "produce",
+   "monthlyQuantity": 10.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F35-5",
+   "from": "mushroom",
+   "to": "restaurants",
+   "materialId": "mushroom",
+   "monthlyQuantity": 1.0,
+   "unit": "kg",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F55-6",
+   "from": "entrepreneurs",
+   "to": "hotels",
+   "materialId": "upcycled",
+   "monthlyQuantity": 900.0,
+   "unit": "adet",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F37-7",
+   "from": "farmers",
+   "to": "hotels",
+   "materialId": "produce",
+   "monthlyQuantity": 4.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F52-8",
+   "from": "pellet",
+   "to": "hotels",
+   "materialId": "wood_pellets",
+   "monthlyQuantity": 15.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F53-9",
+   "from": "panel",
+   "to": "carpentry",
+   "materialId": "particleboard",
+   "monthlyQuantity": 40.0,
+   "unit": "m3",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F15-10",
+   "from": "hotels",
+   "to": "textile",
+   "materialId": "linen",
+   "monthlyQuantity": 3.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli",
+    "Ön işlem gerekli: Lif içeriği tespiti"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T33",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F54-11",
+   "from": "paper_mill",
+   "to": "textile",
+   "materialId": "recycled_board",
+   "monthlyQuantity": 1.5,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F43-12",
+   "from": "recycling",
+   "to": "steel",
+   "materialId": "scrap",
+   "monthlyQuantity": 140.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ayrıştırma",
+    "Atık-sonu kriterleri karşılanmadıkça atık mevzuatı uygulanır"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T12",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F29-13",
+   "from": "steel",
+   "to": "metalworks",
+   "materialId": "steelsheet",
+   "monthlyQuantity": 300.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F26-14",
+   "from": "steel",
+   "to": "cement",
+   "materialId": "gbf_slag",
+   "monthlyQuantity": 800.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "İşleme kapasitesi (800 ton) arzdan düşük"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T17",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F7-15",
+   "from": "cafes",
+   "to": "mushroom",
+   "materialId": "coffee",
+   "monthlyQuantity": 9.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T01",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F34-16",
+   "from": "mushroom",
+   "to": "compost",
+   "materialId": "substrate",
+   "monthlyQuantity": 14.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": "T03",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F12-17",
+   "from": "restaurants",
+   "to": "compost",
+   "materialId": "vegetable_fruit_residue",
+   "monthlyQuantity": 12.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ambalaj ayrıştırma",
+    "Anaerobik koşulları önlemek için yapılandırıcı malzeme"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T04",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F17-17",
+   "from": "hotels",
+   "to": "compost",
+   "materialId": "vegetable_fruit_residue",
+   "monthlyQuantity": 8.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ambalaj ayrıştırma",
+    "Anaerobik koşulları önlemek için yapılandırıcı malzeme"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T04",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F11-18",
+   "from": "restaurants",
+   "to": "compost",
+   "materialId": "foodwaste",
+   "monthlyQuantity": 30.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli",
+    "Ön işlem gerekli: Ambalaj ayrıştırma",
+    "Hayvansal yan ürün kuralları ve ulusal mevzuat kapsamında değerlendirilmeli"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T10",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F51-19",
+   "from": "municipality",
+   "to": "compost",
+   "materialId": "greenwaste",
+   "monthlyQuantity": 35.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T05",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F36-20",
+   "from": "compost",
+   "to": "farmers",
+   "materialId": "compost",
+   "monthlyQuantity": 40.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F19-21",
+   "from": "bakery",
+   "to": "farmers",
+   "materialId": "stale_bread",
+   "monthlyQuantity": 5.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Küf kontrolü",
+    "Yem mevzuatına uygunluk (Türkiye mevzuatı araştırılacak)",
+    "Hayvansal ürün içermemeli",
+    "Küflü ürün kabul edilmemeli"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T08",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F3-23",
+   "from": "citizens",
+   "to": "schools",
+   "materialId": "pc",
+   "monthlyQuantity": 40.0,
+   "unit": "adet",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Veri silme; Donanım testi",
+    "AEEE mevzuatı ve atık hiyerarşisi"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T40",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F37-24",
+   "from": "farmers",
+   "to": "schools",
+   "materialId": "produce",
+   "monthlyQuantity": 3.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F52-25",
+   "from": "pellet",
+   "to": "schools",
+   "materialId": "wood_pellets",
+   "monthlyQuantity": 30.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F44-26",
+   "from": "recycling",
+   "to": "repair",
+   "materialId": "components",
+   "monthlyQuantity": 300.0,
+   "unit": "kg",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli",
+    "Ön işlem gerekli: Bileşen testi"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T45",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F4-27",
+   "from": "citizens",
+   "to": "repair",
+   "materialId": "used_phone",
+   "monthlyQuantity": 60.0,
+   "unit": "adet",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Veri silme; Batarya kontrolü",
+    "AEEE mevzuatı ve atık hiyerarşisi"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T41",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F30-28",
+   "from": "metalworks",
+   "to": "recycling",
+   "materialId": "swarf",
+   "monthlyQuantity": 45.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Kesme sıvısı/yağ giderme",
+    "'oil' kirliliği ön işlemle giderilmeli"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T15",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F57-29",
+   "from": "construction",
+   "to": "recycling",
+   "materialId": "cscrap",
+   "monthlyQuantity": 60.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Beton/kaplama kalıntısından ayırma"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T16",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F38-30",
+   "from": "schools",
+   "to": "recycling",
+   "materialId": "ewaste",
+   "monthlyQuantity": 1.2,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Yetkili/lisanslı AEEE işleme tesisi gerekir"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T42",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F5-31",
+   "from": "citizens",
+   "to": "recycling",
+   "materialId": "pet_bottles",
+   "monthlyQuantity": 6.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ayrıştırma; Yıkama"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T35",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F40-31",
+   "from": "schools",
+   "to": "recycling",
+   "materialId": "pet_bottles",
+   "monthlyQuantity": 2.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ayrıştırma; Yıkama"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T35",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F10-32",
+   "from": "cafes",
+   "to": "recycling",
+   "materialId": "glass_cullet",
+   "monthlyQuantity": 2.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F14-32",
+   "from": "restaurants",
+   "to": "recycling",
+   "materialId": "glass_cullet",
+   "monthlyQuantity": 3.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F18-32",
+   "from": "hotels",
+   "to": "recycling",
+   "materialId": "glass_cullet",
+   "monthlyQuantity": 2.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F9-33",
+   "from": "cafes",
+   "to": "recycling",
+   "materialId": "cardboard",
+   "monthlyQuantity": 4.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F25-33",
+   "from": "textile",
+   "to": "recycling",
+   "materialId": "cardboard",
+   "monthlyQuantity": 1.5,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F41-33",
+   "from": "schools",
+   "to": "recycling",
+   "materialId": "cardboard",
+   "monthlyQuantity": 1.5,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F31-34",
+   "from": "metalworks",
+   "to": "recycling",
+   "materialId": "aluminium_scrap",
+   "monthlyQuantity": 4.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F32-35",
+   "from": "metalworks",
+   "to": "recycling",
+   "materialId": "copper_scrap",
+   "monthlyQuantity": 300.0,
+   "unit": "kg",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F2-36",
+   "from": "citizens",
+   "to": "social",
+   "materialId": "clothes",
+   "monthlyQuantity": 8.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ayıklama; Hijyen kontrolü"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T34",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F6-37",
+   "from": "citizens",
+   "to": "social",
+   "materialId": "furniture",
+   "monthlyQuantity": 25.0,
+   "unit": "adet",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T44",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F26-38",
+   "from": "steel",
+   "to": "university",
+   "materialId": "gbf_slag",
+   "monthlyQuantity": 2.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli",
+    "Ön işlem gerekli: Öğütme"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T20",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F1-39",
+   "from": "citizens",
+   "to": "biodiesel",
+   "materialId": "oil",
+   "monthlyQuantity": 3100.0,
+   "unit": "litre",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": "T11",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F8-39",
+   "from": "cafes",
+   "to": "biodiesel",
+   "materialId": "oil",
+   "monthlyQuantity": 5200.0,
+   "unit": "litre",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": "T11",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F13-39",
+   "from": "restaurants",
+   "to": "biodiesel",
+   "materialId": "oil",
+   "monthlyQuantity": 3700.0,
+   "unit": "litre",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": "T11",
+    "transformation_status": "SOURCE_SUPPORTED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F50-40",
+   "from": "biodiesel",
+   "to": "municipality",
+   "materialId": "biodiesel",
+   "monthlyQuantity": 6800.0,
+   "unit": "litre",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F36-41",
+   "from": "compost",
+   "to": "municipality",
+   "materialId": "compost",
+   "monthlyQuantity": 18.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F58-42",
+   "from": "cdw_recycler",
+   "to": "municipality",
+   "materialId": "recycled_aggregate",
+   "monthlyQuantity": 300.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F27-43",
+   "from": "steel",
+   "to": "municipality",
+   "materialId": "steel_slag",
+   "monthlyQuantity": 200.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Hava koşullarında veya buharla yaşlandırma",
+    "Genleşme kaynaklı kaplama hasarı riski"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T21",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F20-44",
+   "from": "carpentry",
+   "to": "pellet",
+   "materialId": "sawdust",
+   "monthlyQuantity": 12.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T25",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F21-46",
+   "from": "carpentry",
+   "to": "panel",
+   "materialId": "wood_offcuts",
+   "monthlyQuantity": 8.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Ayıklama; Yongalama"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T27",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F46-47",
+   "from": "recycling",
+   "to": "glass_plant",
+   "materialId": "glass_cullet",
+   "monthlyQuantity": 7.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Renk ayrıştırma; Kontaminasyon giderme"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T38",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F41-48",
+   "from": "schools",
+   "to": "paper_mill",
+   "materialId": "cardboard",
+   "monthlyQuantity": 0.5,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: EN 643 sınıflandırma"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T39",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F47-48",
+   "from": "recycling",
+   "to": "paper_mill",
+   "materialId": "cardboard",
+   "monthlyQuantity": 6.5,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: EN 643 sınıflandırma"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T39",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F23-49",
+   "from": "textile",
+   "to": "entrepreneurs",
+   "materialId": "cotton_scraps",
+   "monthlyQuantity": 5.0,
+   "unit": "ton",
+   "verification": "hypothesis",
+   "requirements": [
+    "Bu dönüşüm yolu için kaynak/kanıt araştırması gerekli"
+   ],
+   "compatibility": {
+    "result": "INSUFFICIENT_INFO",
+    "result_tr": "Yetersiz bilgi",
+    "transformation_id": "T31",
+    "transformation_status": "RESEARCH_NEEDED"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F33-50",
+   "from": "cement",
+   "to": "construction",
+   "materialId": "slag_cement",
+   "monthlyQuantity": 1200.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F58-51",
+   "from": "cdw_recycler",
+   "to": "construction",
+   "materialId": "recycled_aggregate",
+   "monthlyQuantity": 100.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Teslim öncesi kalite ve miktar teyidi"
+   ],
+   "compatibility": {
+    "result": "SUITABLE",
+    "result_tr": "Uygun",
+    "transformation_id": null,
+    "transformation_status": null
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  },
+  {
+   "id": "F56-52",
+   "from": "construction",
+   "to": "cdw_recycler",
+   "materialId": "cd_concrete",
+   "monthlyQuantity": 500.0,
+   "unit": "ton",
+   "verification": "literature",
+   "requirements": [
+    "Ön işlem gerekli: Kaynağında ayrıştırma; Yıkım öncesi denetim",
+    "'gypsum' kirliliği ön işlemle giderilmeli"
+   ],
+   "compatibility": {
+    "result": "CONDITIONAL",
+    "result_tr": "Koşullu uygun",
+    "transformation_id": "T43",
+    "transformation_status": "CONDITIONAL"
+   },
+   "provenance": {
+    "status": "CALCULATED",
+    "effective_status": "SIMULATED",
+    "derived_from": [
+     "SIMULATED"
+    ],
+    "kind": "computed",
+    "label": "Hesaplanmış",
+    "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+    "source_ids": [],
+    "note": "Simülasyon arz/talep kayıtlarından kural tabanlı eşleştirme ile hesaplandı. Graf kenarı fiziksel olarak doğrulanmış akış değildir."
+   }
+  }
+ ],
+ "materials": [
+  {
+   "id": "aluminium_scrap",
+   "name": "Alüminyum hurdası",
+   "category": "metal",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "biodiesel",
+   "name": "Biyodizel",
+   "category": "industrial",
+   "unit": "litre",
+   "unitValueTRY": 38,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "cardboard",
+   "name": "Karton ve oluklu mukavva",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "cd_concrete",
+   "name": "Beton ve tuğla yıkıntısı",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 50,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "clothes",
+   "name": "Kullanılmış giysi",
+   "category": "textile",
+   "unit": "ton",
+   "unitValueTRY": 6000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "coffee",
+   "name": "Kahve telvesi",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 1800,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "components",
+   "name": "Geri kazanılmış elektronik bileşen",
+   "category": "electronic",
+   "unit": "kg",
+   "unitValueTRY": 90,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "compost",
+   "name": "Kompost",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 2500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "copper_scrap",
+   "name": "Bakır hurdası",
+   "category": "metal",
+   "unit": "kg",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "cotton_scraps",
+   "name": "Pamuklu kumaş kırpıntıları",
+   "category": "textile",
+   "unit": "ton",
+   "unitValueTRY": 3500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "cscrap",
+   "name": "İnşaat kaynaklı metal hurda",
+   "category": "metal",
+   "unit": "ton",
+   "unitValueTRY": 7000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "ewaste",
+   "name": "Arızalı elektronik eşya (AEEE)",
+   "category": "electronic",
+   "unit": "ton",
+   "unitValueTRY": 14000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "foodwaste",
+   "name": "Yemek artığı (mutfak/catering)",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 400,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "furniture",
+   "name": "Kullanılmış mobilya",
+   "category": "industrial",
+   "unit": "adet",
+   "unitValueTRY": 0,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "gbf_slag",
+   "name": "Granüle yüksek fırın cürufu",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 450,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "glass_cullet",
+   "name": "Cam kırığı",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "greenwaste",
+   "name": "Park ve bahçe atığı",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 300,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "linen",
+   "name": "Eski çarşaf ve havlu",
+   "category": "textile",
+   "unit": "ton",
+   "unitValueTRY": 4000,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "mill_scale",
+   "name": "Tufal",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "mushroom",
+   "name": "İstiridye mantarı",
+   "category": "organic",
+   "unit": "kg",
+   "unitValueTRY": 90000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "oil",
+   "name": "Kullanılmış kızartma yağı",
+   "category": "organic",
+   "unit": "litre",
+   "unitValueTRY": 18,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "particleboard",
+   "name": "Yonga levha",
+   "category": "industrial",
+   "unit": "m3",
+   "unitValueTRY": 9000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "pc",
+   "name": "Kullanılmış bilgisayar",
+   "category": "electronic",
+   "unit": "adet",
+   "unitValueTRY": 4500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "pet_bottles",
+   "name": "PET şişe",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "polyester_scraps",
+   "name": "Polyester kumaş artıkları",
+   "category": "textile",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "produce",
+   "name": "Taze tarım ürünü",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 22000,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "recycled_aggregate",
+   "name": "Geri kazanılmış agrega",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 650,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "recycled_board",
+   "name": "Geri dönüştürülmüş karton",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "repaired",
+   "name": "Yenilenmiş cihaz",
+   "category": "electronic",
+   "unit": "adet",
+   "unitValueTRY": 2500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "reused_clothing",
+   "name": "Yeniden kullanılan giysi",
+   "category": "textile",
+   "unit": "adet",
+   "unitValueTRY": 0,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "reused_furniture",
+   "name": "Onarılmış mobilya",
+   "category": "industrial",
+   "unit": "adet",
+   "unitValueTRY": 0,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "rpet_flakes",
+   "name": "rPET pul",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "sawdust",
+   "name": "Ahşap talaşı",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 1200,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "scrap",
+   "name": "Demir-çelik hurdası",
+   "category": "metal",
+   "unit": "ton",
+   "unitValueTRY": 11000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "slag_cement",
+   "name": "Cüruflu çimento (CEM II / CEM III)",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 3200,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "stale_bread",
+   "name": "Bayat ekmek",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 1500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "steel_slag",
+   "name": "Çelik üretim cürufu (BOF/EAF)",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 300,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "steelsheet",
+   "name": "Çelik ürün (sac/profil)",
+   "category": "metal",
+   "unit": "ton",
+   "unitValueTRY": 31000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "substrate",
+   "name": "Kullanılmış mantar yetiştirme ortamı",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 900,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "swarf",
+   "name": "Metal talaşı (çelik işleme)",
+   "category": "metal",
+   "unit": "ton",
+   "unitValueTRY": 9000,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "treated_wood_waste",
+   "name": "Boyalı / kaplamalı ahşap atığı",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "upcycled",
+   "name": "İleri dönüşüm tekstil ürünü",
+   "category": "textile",
+   "unit": "adet",
+   "unitValueTRY": 160,
+   "verificationStatus": "UNKNOWN"
+  },
+  {
+   "id": "used_phone",
+   "name": "Kullanılmış telefon",
+   "category": "electronic",
+   "unit": "adet",
+   "unitValueTRY": 0,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "vegetable_fruit_residue",
+   "name": "Sebze ve meyve artıkları",
+   "category": "organic",
+   "unit": "ton",
+   "unitValueTRY": 300,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "wood_offcuts",
+   "name": "Ahşap kırpıntıları (işlem görmemiş)",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 1500,
+   "verificationStatus": "VERIFIED"
+  },
+  {
+   "id": "wood_pellets",
+   "name": "Ahşap pelet",
+   "category": "industrial",
+   "unit": "ton",
+   "unitValueTRY": 6000,
+   "verificationStatus": "VERIFIED"
+  }
+ ],
+ "excluded": [
+  {
+   "supply_id": 16,
+   "demand_id": 22,
+   "from": "hotels",
+   "to": "farmers",
+   "material_id": "foodwaste",
+   "result": "NOT_SUITABLE",
+   "result_tr": "Uygun değil",
+   "transformation_id": "T09",
+   "reasons": [
+    "T09 'Uygun değil': Çiftlik hayvanlarına yem olarak verme"
+   ]
+  },
+  {
+   "supply_id": 39,
+   "demand_id": 22,
+   "from": "schools",
+   "to": "farmers",
+   "material_id": "foodwaste",
+   "result": "NOT_SUITABLE",
+   "result_tr": "Uygun değil",
+   "transformation_id": "T09",
+   "reasons": [
+    "T09 'Uygun değil': Çiftlik hayvanlarına yem olarak verme"
+   ]
+  },
+  {
+   "supply_id": 22,
+   "demand_id": 45,
+   "from": "carpentry",
+   "to": "pellet",
+   "material_id": "treated_wood_waste",
+   "result": "NOT_SUITABLE",
+   "result_tr": "Uygun değil",
+   "transformation_id": "T26",
+   "reasons": [
+    "T26 'Uygun değil': Peletleme"
+   ]
+  }
+ ],
+ "provenance": {
+  "organizations": {
+   "status": "SIMULATED",
+   "effective_status": "SIMULATED",
+   "derived_from": [],
+   "kind": "simulation",
+   "label": "Simülasyon",
+   "source": "DÖNGÜ2053 Karabük pilot senaryosu v0.2",
+   "source_ids": [],
+   "note": "Temsili sektör kümeleri; gerçek kuruluş verisi değildir.",
+   "updatedAt": "2026-12-12"
+  },
+  "flows": {
+   "status": "CALCULATED",
+   "effective_status": "SIMULATED",
+   "derived_from": [
+    "SIMULATED"
+   ],
+   "kind": "computed",
+   "label": "Hesaplanmış",
+   "source": "DÖNGÜ2053 arz-talep eşleştirme v0.2",
+   "source_ids": []
+  },
+  "unit_values": {
+   "status": "ASSUMED",
+   "effective_status": "ASSUMED",
+   "derived_from": [],
+   "kind": "assumption",
+   "label": "Varsayım",
+   "source": "DÖNGÜ2053 senaryo birim değerleri",
+   "source_ids": [],
+   "note": "Piyasa verisi değildir; yalnızca göreli sıralama için."
+  }
+ },
+ "notice": "Karabük pilot ağı TEMSİLİDİR. Kuruluşlar sektör arketipleridir; miktarlar simülasyondur."
+}

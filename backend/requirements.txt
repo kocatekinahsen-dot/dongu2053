@@ -1,0 +1,11 @@
+# DÖNGÜ2053 backend — Faz 02
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+sqlalchemy>=2.0
+alembic>=1.13
+networkx>=3.2
+pandas>=2.1
+# test
+pytest>=8.0
+httpx>=0.27
